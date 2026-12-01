@@ -8,7 +8,9 @@ Use the layer selector to show Biblical military events, Intertestamental milita
 
 ## How the events were selected and located
 
-The biblical inventory was assembled by reviewing scriptural accounts of military events, grouping parallel accounts under a single event and recording the passages and source evidence for each entry. The inventory includes 51 events, of which 35 have map markers. Place matches were checked against geographic sources including OpenBible.info and Pleiades. The map indicates when a pin represents a named locality, a wider area or a traditional identification. Some coordinates are rounded, and uncertain locations may remain unmapped.
+Robert Rouse's [Theographic Bible Metadata (Viz.Bible)](https://theographic.netlify.app/) provided the foundation for the biblical event inventory. It helped connect events to Scripture references and named places, identify likely locations, and cross-check those connections against other datasets. The review grouped parallel accounts under a single event and recorded the passages and source evidence for each entry. Agreement between datasets can reflect shared sources.
+
+The inventory includes 51 events, of which 35 have map markers. The coordinates used for the map were later checked directly against OpenBible.info and Pleiades. The map indicates when a pin represents a named locality, a wider area or a traditional identification. Some coordinates are rounded, and uncertain locations may remain unmapped.
 
 Ten intertestamental events were selected for their relevance to the region and period between the Old and New Testaments. Reviewers matched historical event identities and places and distinguished references to an event from references that supply place or period context.
 
