@@ -1,0 +1,408 @@
+{
+  "curationLicense": {
+    "id": "CC-BY-SA-4.0",
+    "url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          35.145264,
+          31.625321
+        ],
+        "type": "Point"
+      },
+      "id": "Q109802015",
+      "properties": {
+        "date": {
+          "original": "-0162-01-01T00:00:00Z",
+          "precision": "year",
+          "source": "wikidata_rdf_P585",
+          "titleYear": -163,
+          "titleYearDisagrees": false,
+          "year": -163
+        },
+        "editorial": {
+          "rule": "INCLUDE_WARS: maccabean revolt",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Maccabee campaigns of 163 BCE",
+        "parentWars": [
+          "Maccabean Revolt"
+        ],
+        "qid": "Q109802015",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          34.989458333,
+          31.8393
+        ],
+        "type": "Point"
+      },
+      "id": "Q1268317",
+      "properties": {
+        "date": {
+          "original": "-0164-09-01T00:00:00Z",
+          "precision": "month",
+          "source": "wikidata_rdf_P585",
+          "titleYear": null,
+          "titleYearDisagrees": false,
+          "year": -165
+        },
+        "editorial": {
+          "rule": "INCLUDE_WARS: maccabean revolt",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Battle of Emmaus",
+        "parentWars": [
+          "Maccabean Revolt"
+        ],
+        "qid": "Q1268317",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.2333,
+          31.8333
+        ],
+        "type": "Point"
+      },
+      "id": "Q1268331",
+      "properties": {
+        "date": {
+          "original": "-0160-03-01T00:00:00Z",
+          "precision": "month",
+          "source": "wikidata_rdf_P585",
+          "titleYear": null,
+          "titleYearDisagrees": false,
+          "year": -161
+        },
+        "editorial": {
+          "rule": "INCLUDE_WARS: maccabean revolt",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Battle of Adasa",
+        "parentWars": [
+          "Maccabean Revolt"
+        ],
+        "qid": "Q1268331",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.115443,
+          31.885536
+        ],
+        "type": "Point"
+      },
+      "id": "Q1268339",
+      "properties": {
+        "date": {
+          "original": "-0165-01-01T00:00:00Z",
+          "precision": "year",
+          "source": "wikidata_rdf_P585",
+          "titleYear": null,
+          "titleYearDisagrees": false,
+          "year": -166
+        },
+        "editorial": {
+          "rule": "INCLUDE_WARS: maccabean revolt",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Battle of Beth Horon",
+        "parentWars": [
+          "Maccabean Revolt"
+        ],
+        "qid": "Q1268339",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.12325,
+          31.664
+        ],
+        "type": "Point"
+      },
+      "id": "Q1268349",
+      "properties": {
+        "date": {
+          "original": "-0161-05-01T00:00:00Z",
+          "precision": "month",
+          "source": "wikidata_rdf_P585",
+          "titleYear": null,
+          "titleYearDisagrees": false,
+          "year": -162
+        },
+        "editorial": {
+          "rule": "INCLUDE_WARS: maccabean revolt",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Battle of Beth Zechariah",
+        "parentWars": [
+          "Maccabean Revolt"
+        ],
+        "qid": "Q1268349",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.20830556,
+          31.87608333
+        ],
+        "type": "Point"
+      },
+      "id": "Q1281077",
+      "properties": {
+        "date": {
+          "original": "-0159-04-01T00:00:00Z",
+          "precision": "month",
+          "source": "wikidata_rdf_P585",
+          "titleYear": null,
+          "titleYearDisagrees": false,
+          "year": -160
+        },
+        "editorial": {
+          "rule": "INCLUDE_WARS: maccabean revolt",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Battle of Elasa",
+        "parentWars": [
+          "Maccabean Revolt"
+        ],
+        "qid": "Q1281077",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.094155,
+          31.589383
+        ],
+        "type": "Point"
+      },
+      "id": "Q1290572",
+      "properties": {
+        "date": {
+          "original": "-0163-10-01T00:00:00Z",
+          "precision": "month",
+          "source": "wikidata_rdf_P585",
+          "titleYear": null,
+          "titleYearDisagrees": false,
+          "year": -164
+        },
+        "editorial": {
+          "rule": "INCLUDE_WARS: maccabean revolt",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Battle of Beth Zur",
+        "parentWars": [
+          "Maccabean Revolt"
+        ],
+        "qid": "Q1290572",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.306389,
+          31.698889
+        ],
+        "type": "Point"
+      },
+      "id": "Q16178616",
+      "properties": {
+        "date": {
+          "original": "-0165-01-01T00:00:00Z",
+          "precision": "unknown",
+          "source": "wikidata_P580",
+          "titleYear": null,
+          "titleYearDisagrees": false,
+          "year": -165
+        },
+        "editorial": {
+          "rule": "INCLUDE_WARS: maccabean revolt",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Second Judeo–Seleucid War",
+        "parentWars": [
+          "Maccabean Revolt"
+        ],
+        "qid": "Q16178616",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.24083333,
+          32.05444444
+        ],
+        "type": "Point"
+      },
+      "id": "Q2920325",
+      "properties": {
+        "date": {
+          "original": "-0166-01-01T00:00:00Z",
+          "precision": "year",
+          "source": "wikidata_rdf_P585",
+          "titleYear": null,
+          "titleYearDisagrees": false,
+          "year": -167
+        },
+        "editorial": {
+          "rule": "INCLUDE_WARS: maccabean revolt",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Battle of the Ascent of Lebonah",
+        "parentWars": [
+          "Maccabean Revolt"
+        ],
+        "qid": "Q2920325",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          34.459722222,
+          31.5075
+        ],
+        "type": "Point"
+      },
+      "id": "Q97279153",
+      "properties": {
+        "date": {
+          "original": "-0094-01-01T00:00:00Z",
+          "precision": "year",
+          "source": "wikidata_rdf_P585",
+          "titleYear": null,
+          "titleYearDisagrees": false,
+          "year": -95
+        },
+        "editorial": {
+          "rule": "INCLUDE_QIDS: Q97279153",
+          "status": "keep_verified"
+        },
+        "geography": {
+          "qualification": "Source location and place-matching evidence. Exact battlefield position and geographic precision are not established."
+        },
+        "name": "Siege of Gaza",
+        "parentWars": [
+          "Hasmonean campaigns against the Hellenistic cities"
+        ],
+        "qid": "Q97279153",
+        "references": {
+          "eventPassages": null,
+          "eventVerseRecordIds": [],
+          "eventVerses": []
+        }
+      },
+      "type": "Feature"
+    }
+  ],
+  "sources": {
+    "theographic": {
+      "attribution": "Theographic Bible Metadata by Robert Rouse / Viz.Bible, licensed CC BY-SA 4.0.",
+      "commitSha": "4886c5adb73e2237463cc35d3e97cb4a8614fabd",
+      "commitUrl": "https://github.com/robertrouse/theographic-bible-metadata/commit/4886c5adb73e2237463cc35d3e97cb4a8614fabd",
+      "creator": "Robert Rouse / Viz.Bible",
+      "license": "CC-BY-SA-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "originalSourceBibliography": "https://github.com/robertrouse/theographic-bible-metadata/blob/4886c5adb73e2237463cc35d3e97cb4a8614fabd/docs/data-source-bibliography.md",
+      "repository": "https://github.com/robertrouse/theographic-bible-metadata"
+    },
+    "wikidata": {
+      "license": "CC0-1.0",
+      "licenseName": "CC0 1.0 Universal",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "name": "Wikidata contributors",
+      "url": "https://www.wikidata.org/"
+    }
+  },
+  "type": "FeatureCollection"
+}

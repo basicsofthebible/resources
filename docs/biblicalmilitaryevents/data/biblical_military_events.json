@@ -1,0 +1,241 @@
+{
+  "attribution": [
+    {
+      "credit": "Project editors",
+      "license": "Release terms unresolved",
+      "license_url": null,
+      "source_key": "manual_editorial",
+      "source_url": null,
+      "version": "1.0"
+    },
+    {
+      "credit": "Theographic Bible Metadata by Robert Rouse / Viz.Bible, licensed CC BY-SA 4.0.",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_key": "theographic_events",
+      "source_url": "https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/4886c5adb73e2237463cc35d3e97cb4a8614fabd/json/events.json",
+      "version": "4886c5adb73e2237463cc35d3e97cb4a8614fabd"
+    },
+    {
+      "credit": "Theographic Bible Metadata by Robert Rouse / Viz.Bible, licensed CC BY-SA 4.0.",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_key": "theographic_geo",
+      "source_url": "https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/4886c5adb73e2237463cc35d3e97cb4a8614fabd/geo/bible-places.geojson",
+      "version": "4886c5adb73e2237463cc35d3e97cb4a8614fabd"
+    },
+    {
+      "credit": "Theographic Bible Metadata by Robert Rouse / Viz.Bible, licensed CC BY-SA 4.0.",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_key": "theographic_places",
+      "source_url": "https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/4886c5adb73e2237463cc35d3e97cb4a8614fabd/json/places.json",
+      "version": "4886c5adb73e2237463cc35d3e97cb4a8614fabd"
+    },
+    {
+      "credit": "Theographic Bible Metadata by Robert Rouse / Viz.Bible, licensed CC BY-SA 4.0.",
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_key": "theographic_verses",
+      "source_url": "https://raw.githubusercontent.com/robertrouse/theographic-bible-metadata/4886c5adb73e2237463cc35d3e97cb4a8614fabd/json/verses.json",
+      "version": "4886c5adb73e2237463cc35d3e97cb4a8614fabd"
+    },
+    {
+      "credit": "Wikidata contributors",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_key": "wikidata",
+      "source_url": "https://www.wikidata.org/",
+      "version": "Local enriched snapshot; see processed provenance"
+    }
+  ],
+  "attribution_note": "Theographic-derived content carries CC BY-SA 4.0 attribution; Wikidata structured data is CC0 1.0.",
+  "events": [
+    {
+      "event_id": "BME-0001"
+    },
+    {
+      "event_id": "BME-0002"
+    },
+    {
+      "event_id": "BME-0003"
+    },
+    {
+      "event_id": "BME-0004"
+    },
+    {
+      "event_id": "BME-0005"
+    },
+    {
+      "event_id": "BME-0006"
+    },
+    {
+      "event_id": "BME-0007"
+    },
+    {
+      "event_id": "BME-0008"
+    },
+    {
+      "event_id": "BME-0009"
+    },
+    {
+      "event_id": "BME-0010"
+    },
+    {
+      "event_id": "BME-0011"
+    },
+    {
+      "event_id": "BME-0012"
+    },
+    {
+      "event_id": "BME-0013"
+    },
+    {
+      "event_id": "BME-0014"
+    },
+    {
+      "event_id": "BME-0015"
+    },
+    {
+      "event_id": "BME-0016"
+    },
+    {
+      "event_id": "BME-0017"
+    },
+    {
+      "event_id": "BME-0018"
+    },
+    {
+      "event_id": "BME-0019"
+    },
+    {
+      "event_id": "BME-0020"
+    },
+    {
+      "event_id": "BME-0021"
+    },
+    {
+      "event_id": "BME-0022"
+    },
+    {
+      "event_id": "BME-0023"
+    },
+    {
+      "event_id": "BME-0024"
+    },
+    {
+      "event_id": "BME-0025"
+    },
+    {
+      "event_id": "BME-0026"
+    },
+    {
+      "event_id": "BME-0027"
+    },
+    {
+      "event_id": "BME-0028"
+    },
+    {
+      "event_id": "BME-0029"
+    },
+    {
+      "event_id": "BME-0030"
+    },
+    {
+      "event_id": "BME-0031"
+    },
+    {
+      "event_id": "BME-0032"
+    },
+    {
+      "event_id": "BME-0033"
+    },
+    {
+      "event_id": "BME-0034"
+    },
+    {
+      "event_id": "BME-0035"
+    },
+    {
+      "event_id": "BME-0036"
+    },
+    {
+      "event_id": "BME-0037"
+    },
+    {
+      "event_id": "BME-0038"
+    },
+    {
+      "event_id": "BME-0039"
+    },
+    {
+      "event_id": "BME-0040"
+    },
+    {
+      "event_id": "BME-0041"
+    },
+    {
+      "event_id": "BME-0042"
+    },
+    {
+      "event_id": "BME-0043"
+    },
+    {
+      "event_id": "BME-0044"
+    },
+    {
+      "event_id": "BME-0045"
+    },
+    {
+      "event_id": "BME-0046"
+    },
+    {
+      "event_id": "BME-0047"
+    },
+    {
+      "event_id": "BME-0048"
+    },
+    {
+      "event_id": "BME-0049"
+    },
+    {
+      "event_id": "BME-0050"
+    },
+    {
+      "event_id": "BME-0051"
+    }
+  ],
+  "geographic_attribution": [
+    {
+      "credit": "OpenBible.info",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "url": "https://www.openbible.info/geo/"
+    },
+    {
+      "credit": "Pleiades and its contributors",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0/",
+      "url": "https://pleiades.stoa.org/"
+    },
+    {
+      "credit": "GeoNames",
+      "license": "CC BY",
+      "license_url": "https://www.geonames.org/export/",
+      "url": "https://www.geonames.org/"
+    },
+    {
+      "credit": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "url": "https://www.openstreetmap.org/copyright"
+    }
+  ],
+  "theographic_provenance": {
+    "changes": "Selected, normalized, and matched records to Wikidata battle features; calculated distances and confidence.",
+    "commitSha": "4886c5adb73e2237463cc35d3e97cb4a8614fabd",
+    "commitUrl": "https://github.com/robertrouse/theographic-bible-metadata/commit/4886c5adb73e2237463cc35d3e97cb4a8614fabd",
+    "repository": "https://github.com/robertrouse/theographic-bible-metadata",
+    "upstreamBibliography": "https://github.com/robertrouse/theographic-bible-metadata/blob/4886c5adb73e2237463cc35d3e97cb4a8614fabd/docs/data-source-bibliography.md"
+  }
+}

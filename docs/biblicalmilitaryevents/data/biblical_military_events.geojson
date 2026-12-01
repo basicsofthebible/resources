@@ -1,0 +1,2583 @@
+{
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          35.907928,
+          31.588347
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0003-G20cf9a6ac3ccc7b9c09d",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [],
+        "coordinate_source": {
+          "credit": "OpenBible.info / MEGA–Jordan",
+          "url": "https://www.openbible.info/geo/ancient/ad9b1cd"
+        },
+        "event_id": "BME-0003",
+        "event_name": "Israel defeats Sihon",
+        "event_type": "battle",
+        "external_identifiers": [],
+        "location_role": "battlefield",
+        "place_name": "Jahaz",
+        "role_evidence_ref": "Num.21.23",
+        "scripture_references": [
+          "Num.21.21-31",
+          "Deut.2.24-37"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          36.09899664,
+          32.62413708
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0004-G9f7b1ecdbed1089fd413",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://openbible.info/geo/data/merged.txt"
+        },
+        "event_id": "BME-0004",
+        "event_name": "Israel defeats Og",
+        "event_type": "battle",
+        "external_identifiers": [],
+        "location_role": "battlefield",
+        "place_name": "Edrei",
+        "role_evidence_ref": "Num.21.33",
+        "scripture_references": [
+          "Num.21.33-35",
+          "Deut.3.1-7"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.444142,
+          31.871017
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0006-G3058bde58d5e56932a43",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": null,
+            "interpretation": "source_assertion",
+            "source_date_normalized": null,
+            "source_date_raw": null,
+            "source_key": "wikidata",
+            "source_record_id": "Q549459"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1450",
+            "source_date_raw": "-1450",
+            "source_key": "theographic_events",
+            "source_record_id": "rec0t3McGWoyd6kTB"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687917"
+        },
+        "event_id": "BME-0006",
+        "event_name": "Jericho captured",
+        "event_type": "capture",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q549459"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "rec0t3McGWoyd6kTB"
+          }
+        ],
+        "location_role": "capture_site",
+        "place_name": "Jericho",
+        "role_evidence_ref": "Josh.6.20",
+        "scripture_references": [
+          "Josh.6.1-27"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.261577,
+          31.916676
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0007-G3f8be1c3d8b1d1bc7b09",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": null,
+            "interpretation": "source_assertion",
+            "source_date_normalized": null,
+            "source_date_raw": null,
+            "source_key": "wikidata",
+            "source_record_id": "Q116215747"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1450",
+            "source_date_raw": "-1450",
+            "source_key": "theographic_events",
+            "source_record_id": "rec0t3McGWoyd6kTB"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/665310877"
+        },
+        "event_id": "BME-0007",
+        "event_name": "Ai attacked and captured",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q116215747"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "rec0t3McGWoyd6kTB"
+          }
+        ],
+        "location_role": "capture_site",
+        "place_name": "Ai",
+        "role_evidence_ref": "Josh.8.19",
+        "scripture_references": [
+          "Josh.7.2-5",
+          "Josh.8.1-29"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.184362,
+          31.849056
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0008-Ge9fd41ef88dd568cd0f9",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1450",
+            "source_date_raw": "-1450",
+            "source_key": "theographic_events",
+            "source_record_id": "rec0t3McGWoyd6kTB"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687900"
+        },
+        "event_id": "BME-0008",
+        "event_name": "Joshua relieves Gibeon",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "rec0t3McGWoyd6kTB"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Gibeon",
+        "role_evidence_ref": "Josh.10.10",
+        "scripture_references": [
+          "Josh.10.1-15"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          34.966564,
+          31.534716
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0009-G8cf9dc61c85715a31a2e",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1450",
+            "source_date_raw": "-1450",
+            "source_key": "theographic_events",
+            "source_record_id": "rec0t3McGWoyd6kTB"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://www.openbible.info/geo/ancient/abf8e4e"
+        },
+        "event_id": "BME-0009",
+        "event_name": "Joshua takes Makkedah and southern cities",
+        "event_type": "campaign",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "rec0t3McGWoyd6kTB"
+          }
+        ],
+        "location_role": "capture_site",
+        "place_name": "Makkedah",
+        "role_evidence_ref": "Josh.10.28",
+        "scripture_references": [
+          "Josh.10.16-43"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.064096,
+          32.761948
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0013-G92dfddc580ee54519a36",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-1277",
+            "source_date_raw": "-1277",
+            "source_key": "theographic_events",
+            "source_record_id": "recoroJg305CLphtu"
+          },
+          {
+            "date_precision": null,
+            "interpretation": "source_assertion",
+            "source_date_normalized": null,
+            "source_date_raw": null,
+            "source_key": "wikidata",
+            "source_record_id": "Q4871808"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://openbible.info/geo/data/merged.txt"
+        },
+        "event_id": "BME-0013",
+        "event_name": "Deborah and Barak defeat Sisera",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recoroJg305CLphtu"
+          },
+          {
+            "relationship": "candidate",
+            "source_key": "wikidata",
+            "source_record_id": "Q4871808"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Kishon",
+        "role_evidence_ref": "Judg.5.21",
+        "scripture_references": [
+          "Judg.4.4-24",
+          "Judg.5.19-22"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          37.54278,
+          31.36306
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0014-G8ba1461a3fde3b20dde2",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-1250",
+            "source_date_raw": "-1250",
+            "source_key": "theographic_events",
+            "source_record_id": "recD6xiJWvESO0Wea"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://www.openbible.info/geo/ancient/a0415e8"
+        },
+        "event_id": "BME-0014",
+        "event_name": "Gideon defeats Midian",
+        "event_type": "campaign",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recD6xiJWvESO0Wea"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Karkor",
+        "role_evidence_ref": "Judg.8.10-11",
+        "scripture_references": [
+          "Judg.7.1-25",
+          "Judg.8.4-21"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.282111,
+          32.213528
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0015-G6bd27239e007920eab29",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-1217",
+            "source_date_raw": "-1217",
+            "source_key": "theographic_events",
+            "source_record_id": "recNLSBgKYUyByJwa"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/678403"
+        },
+        "event_id": "BME-0015",
+        "event_name": "Abimelech fights Shechem and Thebez",
+        "event_type": "campaign",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recNLSBgKYUyByJwa"
+          }
+        ],
+        "location_role": "capture_site",
+        "place_name": "Shechem",
+        "role_evidence_ref": "Judg.9.45",
+        "scripture_references": [
+          "Judg.9.22-57"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.23100936,
+          31.82378102
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0017-G5ba127224c6be756bf97",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://openbible.info/geo/data/merged.txt"
+        },
+        "event_id": "BME-0017",
+        "event_name": "Benjamin and Israel fight at Gibeah",
+        "event_type": "battle",
+        "external_identifiers": [],
+        "location_role": "battlefield",
+        "place_name": "Gibeah",
+        "role_evidence_ref": "Judg.20.20",
+        "scripture_references": [
+          "Judg.20.14-48"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          34.930974,
+          32.105237
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0018-G611ba2e86610e5502e19",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1161",
+            "source_date_raw": "-1161",
+            "source_key": "theographic_events",
+            "source_record_id": "rec3z1OqSDMH0rR7y"
+          },
+          {
+            "date_precision": null,
+            "interpretation": "source_assertion",
+            "source_date_normalized": null,
+            "source_date_raw": null,
+            "source_key": "wikidata",
+            "source_record_id": "Q4870318"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-1121",
+            "source_date_raw": "-1121",
+            "source_key": "theographic_events",
+            "source_record_id": "recS77B5S6Jfdq5a3"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687996"
+        },
+        "event_id": "BME-0018",
+        "event_name": "Philistines defeat Israel and take the Ark",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "rec3z1OqSDMH0rR7y"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q4870318"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recS77B5S6Jfdq5a3"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Aphek",
+        "role_evidence_ref": "1Sam.4.1-2",
+        "scripture_references": [
+          "1Sam.4.1-18"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.216417,
+          31.885136
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0019-Gebd0cd6e4c251bbabc85",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": null,
+            "interpretation": "source_assertion",
+            "source_date_normalized": null,
+            "source_date_raw": null,
+            "source_key": "wikidata",
+            "source_record_id": "Q27964147"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://www.openbible.info/geo/ancient/a736f6c"
+        },
+        "event_id": "BME-0019",
+        "event_name": "Samuel and Israel defeat Philistines at Mizpah",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q27964147"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Mizpah",
+        "role_evidence_ref": "1Sam.7.10-11",
+        "scripture_references": [
+          "1Sam.7.7-13"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.27693,
+          31.871273
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0021-G5f9f490c143e3b4da284",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-1024-01-01",
+            "source_date_raw": "-1024-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q4871727"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1094",
+            "source_date_raw": "-1094",
+            "source_key": "theographic_events",
+            "source_record_id": "recKRsEFLaEueJvei"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687957"
+        },
+        "event_id": "BME-0021",
+        "event_name": "Saul and Jonathan fight at Michmash",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q4871727"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recKRsEFLaEueJvei"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Michmash",
+        "role_evidence_ref": "1Sam.13.5;1Sam.14.31",
+        "scripture_references": [
+          "1Sam.13.5-23",
+          "1Sam.14.1-31"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          34.963136,
+          31.690629
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0023-Gb01b2b5f1453963ee850",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-1066",
+            "source_date_raw": "-1066",
+            "source_key": "theographic_events",
+            "source_record_id": "rec9JB5FY6jMOyEY3"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1094",
+            "source_date_raw": "-1094",
+            "source_key": "theographic_events",
+            "source_record_id": "recKRsEFLaEueJvei"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://openbible.info/geo/data/merged.txt"
+        },
+        "event_id": "BME-0023",
+        "event_name": "David and Goliath at the Valley of Elah",
+        "event_type": "single_combat",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "rec9JB5FY6jMOyEY3"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recKRsEFLaEueJvei"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Valley of Elah",
+        "role_evidence_ref": "1Sam.17.2-3",
+        "scripture_references": [
+          "1Sam.17.1-54"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.002752,
+          31.614175
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0024-G2cfc132152255d057a69",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1094",
+            "source_date_raw": "-1094",
+            "source_key": "theographic_events",
+            "source_record_id": "recKRsEFLaEueJvei"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://openbible.info/geo/data/merged.txt"
+        },
+        "event_id": "BME-0024",
+        "event_name": "David defeats the Philistines at Keilah",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recKRsEFLaEueJvei"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Keilah",
+        "role_evidence_ref": "1Sam.23.5",
+        "scripture_references": [
+          "1Sam.23.1-5"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.414444,
+          32.433889
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0026-G845b10f991a7f3e96280",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-1055",
+            "source_date_raw": "-1055",
+            "source_key": "theographic_events",
+            "source_record_id": "recXDTsDBCG9DaiGN"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1094",
+            "source_date_raw": "-1094",
+            "source_key": "theographic_events",
+            "source_record_id": "recKRsEFLaEueJvei"
+          },
+          {
+            "date_precision": null,
+            "interpretation": "source_assertion",
+            "source_date_normalized": null,
+            "source_date_raw": null,
+            "source_key": "wikidata",
+            "source_record_id": "Q3636449"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://www.openbible.info/geo/ancient/acf57c5"
+        },
+        "event_id": "BME-0026",
+        "event_name": "Saul dies fighting on Mount Gilboa",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recXDTsDBCG9DaiGN"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recKRsEFLaEueJvei"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q3636449"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Mount Gilboa",
+        "role_evidence_ref": "1Sam.31.1",
+        "scripture_references": [
+          "1Sam.31.1-13",
+          "1Chr.10.1-12"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.234978,
+          31.777189
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0027-Ge56267a60ace0bb1e7ed",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1054",
+            "source_date_raw": "-1054",
+            "source_key": "theographic_events",
+            "source_record_id": "reczzYTmzPPDcP3qv"
+          },
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-1009-01-01",
+            "source_date_raw": "-1009-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q7510114"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687928"
+        },
+        "event_id": "BME-0027",
+        "event_name": "David takes Jebus",
+        "event_type": "capture",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "reczzYTmzPPDcP3qv"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q7510114"
+          }
+        ],
+        "location_role": "capture_site",
+        "place_name": "Jerusalem",
+        "role_evidence_ref": "2Sam.5.6-9",
+        "scripture_references": [
+          "2Sam.5.6-10",
+          "1Chr.11.4-9"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.92413136,
+          31.95018855
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0029-Gea91603df82b7d8807a0",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1054",
+            "source_date_raw": "-1054",
+            "source_key": "theographic_events",
+            "source_record_id": "reczzYTmzPPDcP3qv"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://openbible.info/geo/data/merged.txt"
+        },
+        "event_id": "BME-0029",
+        "event_name": "David fights Ammon and Aram; Rabbah taken",
+        "event_type": "campaign",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "reczzYTmzPPDcP3qv"
+          }
+        ],
+        "location_role": "besieged_city",
+        "place_name": "Rabbah",
+        "role_evidence_ref": "2Sam.11.1;2Sam.12.26",
+        "scripture_references": [
+          "2Sam.10.6-19",
+          "2Sam.11.1",
+          "2Sam.12.26-31",
+          "1Chr.19.6-19",
+          "1Chr.20.1-3"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.764722,
+          32.381111
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0030-Gb9902e9352191b783872",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-1054",
+            "source_date_raw": "-1054",
+            "source_key": "theographic_events",
+            "source_record_id": "reczzYTmzPPDcP3qv"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://www.openbible.info/geo/ancient/aa24ad4"
+        },
+        "event_id": "BME-0030",
+        "event_name": "David fights Absalom in the wood of Ephraim",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "reczzYTmzPPDcP3qv"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Forest of Ephraim",
+        "role_evidence_ref": "2Sam.18.6-8",
+        "scripture_references": [
+          "2Sam.18.1-17"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          34.910085,
+          31.615198
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0033-G64159441e1c796b87b04",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://openbible.info/geo/data/merged.txt"
+        },
+        "event_id": "BME-0033",
+        "event_name": "Asa defeats Zerah at Mareshah",
+        "event_type": "battle",
+        "external_identifiers": [],
+        "location_role": "battlefield",
+        "place_name": "Valley of Zephathah",
+        "role_evidence_ref": "2Chr.14.10",
+        "scripture_references": [
+          "2Chr.14.8-15"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.63729,
+          32.783679
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0034-G61fd661a541e29fab51c",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [],
+        "coordinate_source": {
+          "credit": "OpenBible.info / Israel Antiquities Authority survey",
+          "url": "https://www.openbible.info/geo/ancient/a6fc60d"
+        },
+        "event_id": "BME-0034",
+        "event_name": "Ahab defeats Ben-hadad at Aphek",
+        "event_type": "battle",
+        "external_identifiers": [],
+        "location_role": "battlefield",
+        "place_name": "Aphek",
+        "role_evidence_ref": "1Kgs.20.26-30",
+        "scripture_references": [
+          "1Kgs.20.22-34"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          36.014988,
+          32.499852
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0035-Gd23b60b071647822c117",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [],
+        "coordinate_source": {
+          "credit": "OpenBible.info / MEGA–Jordan",
+          "url": "https://www.openbible.info/geo/ancient/a2fe63c"
+        },
+        "event_id": "BME-0035",
+        "event_name": "Ahab falls at Ramoth-gilead",
+        "event_type": "battle",
+        "external_identifiers": [],
+        "location_role": "battlefield",
+        "place_name": "Ramoth-gilead",
+        "role_evidence_ref": "1Kgs.22.29-35",
+        "scripture_references": [
+          "1Kgs.22.29-38",
+          "2Chr.18.28-34"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.701389,
+          31.180556
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0036-Gc53d803af996acf3a6e0",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0848-01-01",
+            "source_date_raw": "-0848-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q111651453"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0896",
+            "source_date_raw": "-896",
+            "source_key": "theographic_events",
+            "source_record_id": "receNV351SLbofU0a"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0896",
+            "source_date_raw": "-896",
+            "source_key": "theographic_events",
+            "source_record_id": "recCh323mcqdG01EW"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://www.openbible.info/geo/ancient/ab55371"
+        },
+        "event_id": "BME-0036",
+        "event_name": "Israel and Judah campaign against Moab",
+        "event_type": "campaign",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q111651453"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "receNV351SLbofU0a"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recCh323mcqdG01EW"
+          }
+        ],
+        "location_role": "besieged_city",
+        "place_name": "Kir-hareseth",
+        "role_evidence_ref": "2Kgs.3.25",
+        "scripture_references": [
+          "2Kgs.3.4-27"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.190081,
+          32.276445
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0037-Ga16da47b516428779a41",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0896",
+            "source_date_raw": "-896",
+            "source_key": "theographic_events",
+            "source_record_id": "recCh323mcqdG01EW"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/678370"
+        },
+        "event_id": "BME-0037",
+        "event_name": "Arameans besiege Samaria",
+        "event_type": "siege",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recCh323mcqdG01EW"
+          }
+        ],
+        "location_role": "besieged_city",
+        "place_name": "Samaria",
+        "role_evidence_ref": "2Kgs.6.24",
+        "scripture_references": [
+          "2Kgs.6.24-33",
+          "2Kgs.7.1-20"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.234978,
+          31.777189
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0038-Gf77e3b68723e408b6921",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0736-01-01",
+            "source_date_raw": "-0736-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q653706"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0741",
+            "source_date_raw": "-741",
+            "source_key": "theographic_events",
+            "source_record_id": "recglW6zUkkgDVPt9"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0758",
+            "source_date_raw": "-758",
+            "source_key": "theographic_events",
+            "source_record_id": "recQ1bj3p4Lj5MYY6"
+          },
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0733-01-01",
+            "source_date_raw": "-0733-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q18191972"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687928"
+        },
+        "event_id": "BME-0038",
+        "event_name": "Rezin and Pekah attack Ahaz",
+        "event_type": "invasion",
+        "external_identifiers": [
+          {
+            "relationship": "candidate",
+            "source_key": "wikidata",
+            "source_record_id": "Q653706"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recglW6zUkkgDVPt9"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recQ1bj3p4Lj5MYY6"
+          },
+          {
+            "relationship": "candidate",
+            "source_key": "wikidata",
+            "source_record_id": "Q18191972"
+          }
+        ],
+        "location_role": "besieged_city",
+        "place_name": "Jerusalem",
+        "role_evidence_ref": "2Kgs.16.5",
+        "scripture_references": [
+          "2Kgs.16.5-9",
+          "Isa.7.1-9",
+          "2Chr.28.5-8"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.190081,
+          32.276445
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0039-G9ef47c8014b2cb4f4ed6",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0725",
+            "source_date_raw": "-725",
+            "source_key": "theographic_events",
+            "source_record_id": "recRusMYR5At9TlEV"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0729",
+            "source_date_raw": "-729",
+            "source_key": "theographic_events",
+            "source_record_id": "recj8DXN0Leolmr8O"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/678370"
+        },
+        "event_id": "BME-0039",
+        "event_name": "Assyria besieges and takes Samaria",
+        "event_type": "siege",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recRusMYR5At9TlEV"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recj8DXN0Leolmr8O"
+          }
+        ],
+        "location_role": "besieged_city",
+        "place_name": "Samaria",
+        "role_evidence_ref": "2Kgs.17.5-6",
+        "scripture_references": [
+          "2Kgs.17.3-6",
+          "2Kgs.18.9-12"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          34.658057,
+          31.755937
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0040-Gfb2e321c944d1710a715",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0758",
+            "source_date_raw": "-758",
+            "source_key": "theographic_events",
+            "source_record_id": "recQ1bj3p4Lj5MYY6"
+          },
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0714-01-01",
+            "source_date_raw": "-0714-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q4118085"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687838"
+        },
+        "event_id": "BME-0040",
+        "event_name": "Assyria takes Ashdod",
+        "event_type": "capture",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recQ1bj3p4Lj5MYY6"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q4118085"
+          }
+        ],
+        "location_role": "capture_site",
+        "place_name": "Ashdod",
+        "role_evidence_ref": "Isa.20.1",
+        "scripture_references": [
+          "Isa.20.1"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          34.84919,
+          31.565521
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0041-Gb2e2ff34b6b7fe7c7a14",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0725",
+            "source_date_raw": "-725",
+            "source_key": "theographic_events",
+            "source_record_id": "recRusMYR5At9TlEV"
+          },
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0700-01-01",
+            "source_date_raw": "-0700-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q1160074"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687951"
+        },
+        "event_id": "BME-0041",
+        "event_name": "Sennacherib besieges Lachish",
+        "event_type": "siege",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recRusMYR5At9TlEV"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q1160074"
+          }
+        ],
+        "location_role": "besieged_city",
+        "place_name": "Lachish",
+        "role_evidence_ref": "2Chr.32.9",
+        "scripture_references": [
+          "2Kgs.18.13-17",
+          "2Chr.32.9"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.183731,
+          32.583776
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0043-G1712baeab34b3a5d9355",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0639",
+            "source_date_raw": "-639",
+            "source_key": "theographic_events",
+            "source_record_id": "recVf3eQjAq3nk94o"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0608",
+            "source_date_raw": "-608",
+            "source_key": "theographic_events",
+            "source_record_id": "recsdAcHVpiiWFtm0"
+          },
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0608-01-01",
+            "source_date_raw": "-0608-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q913818"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/26356565"
+        },
+        "event_id": "BME-0043",
+        "event_name": "Josiah confronts Pharaoh Necho at Megiddo",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recVf3eQjAq3nk94o"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recsdAcHVpiiWFtm0"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q913818"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Megiddo",
+        "role_evidence_ref": "2Chr.35.22-23",
+        "scripture_references": [
+          "2Kgs.23.29-30",
+          "2Chr.35.20-24"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          38.014921,
+          36.829423
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0044-Gf596710687d8452e5d56",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0627",
+            "source_date_raw": "-627",
+            "source_key": "theographic_events",
+            "source_record_id": "rec5pDuWtEaOK7ehk"
+          },
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0604-01-01",
+            "source_date_raw": "-0604-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q633560"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0604",
+            "source_date_raw": "-604",
+            "source_key": "theographic_events",
+            "source_record_id": "receGE8PyBTLzcHyC"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0608",
+            "source_date_raw": "-608",
+            "source_key": "theographic_events",
+            "source_record_id": "reciunQ6bRGaY2gib"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/658465"
+        },
+        "event_id": "BME-0044",
+        "event_name": "Nebuchadnezzar defeats Necho at Carchemish",
+        "event_type": "battle",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "rec5pDuWtEaOK7ehk"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q633560"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "receGE8PyBTLzcHyC"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "reciunQ6bRGaY2gib"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Carchemish",
+        "role_evidence_ref": "Jer.46.2",
+        "scripture_references": [
+          "Jer.46.2",
+          "2Kgs.24.7"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.234978,
+          31.777189
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0046-Gdd380b5db59a223d05e3",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0596-01-01",
+            "source_date_raw": "-0596-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q1252915"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0597",
+            "source_date_raw": "-597",
+            "source_key": "theographic_events",
+            "source_record_id": "reczmi6XtMXALtcNn"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0596",
+            "source_date_raw": "-596",
+            "source_key": "theographic_events",
+            "source_record_id": "recRk3TUq6rNlELsj"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687928"
+        },
+        "event_id": "BME-0046",
+        "event_name": "Babylon besieges Jerusalem under Jehoiachin",
+        "event_type": "siege",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q1252915"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "reczmi6XtMXALtcNn"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recRk3TUq6rNlELsj"
+          }
+        ],
+        "location_role": "besieged_city",
+        "place_name": "Jerusalem",
+        "role_evidence_ref": "2Kgs.24.10-12",
+        "scripture_references": [
+          "2Kgs.24.10-17",
+          "2Chr.36.9-10"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.234978,
+          31.777189
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0047-G8395282012a84c2201bf",
+      "properties": {
+        "approval_disposition": "approve",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0587",
+            "source_date_raw": "-587",
+            "source_key": "theographic_events",
+            "source_record_id": "recSv1MVzAUoKfHds"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0627",
+            "source_date_raw": "-627",
+            "source_key": "theographic_events",
+            "source_record_id": "rec5pDuWtEaOK7ehk"
+          },
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0589-01-01",
+            "source_date_raw": "-0589-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q1290590"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0587",
+            "source_date_raw": "-587",
+            "source_key": "theographic_events",
+            "source_record_id": "recn1qUN0XBRzSuhG"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0585",
+            "source_date_raw": "-585",
+            "source_key": "theographic_events",
+            "source_record_id": "recWgGipPU3xrdLTO"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0585",
+            "source_date_raw": "-585",
+            "source_key": "theographic_events",
+            "source_record_id": "recHzzfCcXm9ut4oF"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0596",
+            "source_date_raw": "-596",
+            "source_key": "theographic_events",
+            "source_record_id": "recW2cNLqUyMIV6O7"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/687928"
+        },
+        "event_id": "BME-0047",
+        "event_name": "Babylon besieges and takes Jerusalem under Zedekiah",
+        "event_type": "siege",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recSv1MVzAUoKfHds"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "rec5pDuWtEaOK7ehk"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q1290590"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recn1qUN0XBRzSuhG"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recWgGipPU3xrdLTO"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recHzzfCcXm9ut4oF"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recW2cNLqUyMIV6O7"
+          }
+        ],
+        "location_role": "besieged_city",
+        "place_name": "Jerusalem",
+        "role_evidence_ref": "2Kgs.25.1-4",
+        "scripture_references": [
+          "2Kgs.25.1-10",
+          "Jer.39.1-10",
+          "Jer.52.4-14",
+          "Jer.37.5-11"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": null
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.201829,
+          33.269335
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0048-G25ae24f11ba53c5dd2b3",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0592",
+            "source_date_raw": "-592",
+            "source_key": "theographic_events",
+            "source_record_id": "recGUuZfUbylFAytG"
+          },
+          {
+            "date_precision": "unknown",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0586-01-01",
+            "source_date_raw": "-0586-01-01T00:00:00Z",
+            "source_key": "wikidata",
+            "source_record_id": "Q11794916"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/678437"
+        },
+        "event_id": "BME-0048",
+        "event_name": "Nebuchadnezzar campaigns against Tyre",
+        "event_type": "campaign",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recGUuZfUbylFAytG"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "wikidata",
+            "source_record_id": "Q11794916"
+          }
+        ],
+        "location_role": "besieged_city",
+        "place_name": "Tyre",
+        "role_evidence_ref": "Ezek.29.18",
+        "scripture_references": [
+          "Ezek.29.17-20"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          },
+          {
+            "source_key": "wikidata"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          48.253537,
+          32.189934
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0050-G3c83ea99cd6de98f61c3",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0508",
+            "source_date_raw": "-508",
+            "source_key": "theographic_events",
+            "source_record_id": "recVfc4YiI2uLua95"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "Pleiades and its contributors",
+          "url": "https://pleiades.stoa.org/places/912936"
+        },
+        "event_id": "BME-0050",
+        "event_name": "Jews fight their enemies in Esther",
+        "event_type": "armed_uprising",
+        "external_identifiers": [
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recVfc4YiI2uLua95"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Susa",
+        "role_evidence_ref": "Esth.9.6",
+        "scripture_references": [
+          "Esth.9.1-17"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          35.216417,
+          31.885136
+        ],
+        "type": "Point"
+      },
+      "id": "BME-0051-G5ccc4d36661ed13287f7",
+      "properties": {
+        "approval_disposition": "approve_approximate",
+        "chronology": [
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0585",
+            "source_date_raw": "-585",
+            "source_key": "theographic_events",
+            "source_record_id": "recgESLpuqbPEKQ8T"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "contextual_only",
+            "source_date_normalized": "-0627",
+            "source_date_raw": "-627",
+            "source_key": "theographic_events",
+            "source_record_id": "rec5pDuWtEaOK7ehk"
+          },
+          {
+            "date_precision": "year",
+            "interpretation": "source_assertion",
+            "source_date_normalized": "-0585",
+            "source_date_raw": "-585",
+            "source_key": "theographic_events",
+            "source_record_id": "recI4D0gZzlPtmDTC"
+          }
+        ],
+        "coordinate_source": {
+          "credit": "OpenBible.info",
+          "url": "https://www.openbible.info/geo/ancient/a736f6c"
+        },
+        "event_id": "BME-0051",
+        "event_name": "Ishmael and his men attack Gedaliah and the Chaldeans",
+        "event_type": "raid",
+        "external_identifiers": [
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "recgESLpuqbPEKQ8T"
+          },
+          {
+            "relationship": "context",
+            "source_key": "theographic_events",
+            "source_record_id": "rec5pDuWtEaOK7ehk"
+          },
+          {
+            "relationship": "same_event",
+            "source_key": "theographic_events",
+            "source_record_id": "recI4D0gZzlPtmDTC"
+          }
+        ],
+        "location_role": "battlefield",
+        "place_name": "Mizpah",
+        "role_evidence_ref": "Jer.41.1-3",
+        "scripture_references": [
+          "2Kgs.25.25",
+          "Jer.41.1-4",
+          "Jer.41.11-16"
+        ],
+        "source_attribution": [
+          {
+            "source_key": "manual_editorial"
+          },
+          {
+            "source_key": "theographic_events"
+          },
+          {
+            "source_key": "theographic_geo"
+          },
+          {
+            "source_key": "theographic_places"
+          },
+          {
+            "source_key": "theographic_verses"
+          }
+        ],
+        "uncertainty_qualification": "Approximate locality; the source position does not establish an exact location for the military action."
+      },
+      "type": "Feature"
+    }
+  ],
+  "type": "FeatureCollection"
+}

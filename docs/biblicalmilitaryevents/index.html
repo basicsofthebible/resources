@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="./favicon.ico">
+  <title>Biblical Military Events</title>
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css">
+  <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.Default.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/leaflet/leaflet.js"></script>
+  <script defer src="vendor/markercluster/leaflet.markercluster.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main id="map" aria-label="Biblical Military Events map"></main>
+  <header class="battle-overlay battle-title">
+    <h1>Biblical Military Events</h1>
+    <p class="map-subtitle">Explore biblical battles in their geographical and historical context.</p>
+    <button id="about-open" type="button" aria-haspopup="dialog">About this map</button>
+    <p id="map-status" role="status">Loading map data…</p>
+  </header>
+  <aside class="battle-overlay battle-legend" aria-label="Map legend">
+    <ul id="map-legend"></ul>
+    <p>Markers indicate localities, not necessarily exact battlefields.</p>
+  </aside>
+  <dialog id="map-about" aria-labelledby="map-about-title">
+    <header>
+      <h2 id="map-about-title">About this map</h2>
+      <form method="dialog"><button type="submit" autofocus>Close</button></form>
+    </header>
+    <div class="about-content" tabindex="0" role="region" aria-label="Map information">
+      <p>Compare recorded biblical events with curated intertestamental events and other battles from the same broad historical periods. This inventory is selective and does not represent every biblical or historical military event.</p>
+      <h3>Coverage</h3>
+      <ul id="about-coverage"></ul>
+      <h3>Marker categories</h3>
+      <ul id="about-categories"></ul>
+      <h3>How to read the map</h3>
+      <p>Locations can represent a named place, broader area, or traditional identification. Scripture references identify the passages used to associate an event. Contextual references provide background and may describe a place or a broader period.</p>
+      <p>Some Wikidata years are adjusted to follow the usual BC/AD numbering. Exact dates are often unavailable. Conflicting dates for biblical events are shown separately. The scope and date controls filter Contemporaneous battles only.</p>
+      <h3>Sources and methodology</h3>
+      <p>For Contemporaneous battles, the map prefers locations recorded for the event. An associated place can be used when an event location is unavailable. Events linked to the biblical or intertestamental layers and some uncertain matches are excluded from this layer. A missing association does not establish that an event is absent from scripture.</p>
+      <ul id="about-sources"></ul>
+      <p>Basemaps are <a href="https://maps.eox.at/">EOX Terrain Light</a> and <a href="https://cloudless.eox.at/documentation/faq">Sentinel-2 Cloudless 2016</a>. Credits for the selected basemap appear on the map.</p>
+    </div>
+  </dialog>
+  <section id="historical-control" class="historical-control" aria-label="Contemporaneous battles" hidden>
+    <label for="historical-scope">Historical scope</label>
+    <select id="historical-scope"></select>
+    <div class="historical-period">
+      <label for="historical-period">Historical period</label>
+      <select id="historical-period"></select>
+    </div>
+    <fieldset class="historical-dates">
+      <legend>Historical date range</legend>
+      <div class="historical-year-fields">
+        <label>Start year
+          <input id="historical-start-year" type="text" autocomplete="off" spellcheck="false"
+            aria-describedby="historical-date-error">
+        </label>
+        <label>End year
+          <input id="historical-end-year" type="text" autocomplete="off" spellcheck="false"
+            aria-describedby="historical-date-error">
+        </label>
+        <button id="historical-reset" type="button">Reset dates</button>
+      </div>
+      <div class="historical-slider">
+        <div class="historical-slider-track" aria-hidden="true"></div>
+        <input id="historical-start-slider" type="range" step="1" aria-label="Historical start year">
+        <input id="historical-end-slider" type="range" step="1" aria-label="Historical end year">
+      </div>
+      <p id="historical-date-error" role="status" hidden></p>
+    </fieldset>
+    <div id="historical-count" role="status">Historical layer hidden</div>
+  </section>
+</body>
+</html>
