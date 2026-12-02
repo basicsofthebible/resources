@@ -16,6 +16,13 @@ An interactive, multilingual presentation of the Bible's 66 books, arranged chro
 - [Project documentation and downloadable dataset](docs/bstinteractive/README.md)
 - [Interactive graph visualizations](docs/bstinteractive/README.md#interactive-graph-visualizations)
 
+### Biblical Military Events
+
+An interactive map of military events recorded in the Bible, alongside selected intertestamental events and contemporaneous battles.
+
+- [Launch Biblical Military Events](https://basicsofthebible.github.io/resources/biblicalmilitaryevents/)
+- [Project documentation](docs/biblicalmilitaryevents/README.md)
+
 ## Workflows
 
 **[workflows/](workflows/README.md)** — Reusable Python notebooks, supporting code, datasets, and examples documenting how selected resources were produced.
