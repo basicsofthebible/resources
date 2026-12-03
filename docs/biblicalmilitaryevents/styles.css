@@ -95,11 +95,14 @@ html, body, #map { width:100%; height:100%; margin:0; }
 .battle-cluster { --pin:#234e72; --outline:#d4e6f6; }
 .battle-badge.approve_approximate { color:#102b43; }
 .map-subtitle, #map-status { margin:5px 0 0; color:var(--muted); }
-#about-open, #map-about button {
+.title-actions > *, #map-about button {
   font:inherit; color:var(--ink); background:#fff; border:1px solid var(--line);
   border-radius:5px; min-height:30px; padding:3px 8px; cursor:pointer;
 }
-#about-open { margin-top:6px; }
+.title-actions { display:flex; flex-wrap:wrap; gap:6px; margin-top:6px; }
+.title-actions a {
+  display:inline-flex; align-items:center; box-sizing:border-box; text-decoration:none;
+}
 #map-about {
   box-sizing:border-box; width:min(540px, calc(100vw - 24px)); max-height: min(76dvh, 560px);
   padding:0; border:1px solid var(--line); border-radius:9px; color:var(--ink);
