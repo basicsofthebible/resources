@@ -251,7 +251,9 @@ async function initializeMap() {
     }
     biblicalCluster.addLayers(Object.values(biblicalMarkers).flat());
     if (bounds.length) {
-        map.fitBounds(bounds, {paddingTopLeft: [28, 100], paddingBottomRight: [28, 75], maxZoom: 10});
+        // Keep the previous bounds-based zoom at each viewport size.
+        const zoom = Math.min(10, map.getBoundsZoom(bounds, false, L.point(56, 175)));
+        map.setView([31.7771895, 35.234978], zoom);
     }
     const historicalOverlay = L.featureGroup();
     const intertestamentalMap = installIntertestamental(map, intertestamental);
