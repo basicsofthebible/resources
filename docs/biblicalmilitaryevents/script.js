@@ -501,7 +501,7 @@ function installHistory(inventoryMap, historicalOverlay, history, intertestament
     const rows = history.features.filter(feature => feature.properties.default_eligible === true).map(feature => {
         const props = feature.properties;
         return [feature.id, props.qid, props.name, ...feature.geometry.coordinates, props.year,
-            props.parent_wars, props.date_provenance, props.date_precision];
+            props.parent_wars, props.date_provenance, props.date_precision, props.supplementary_locality];
     });
     const historicalData = {rows, scopes: SCOPES, defaultScope: DEFAULT_SCOPE};
     const panel = document.getElementById('historical-control');
@@ -535,7 +535,7 @@ function installHistory(inventoryMap, historicalOverlay, history, intertestament
         wikidata_rdf_P585: 'Wikidata RDF · normalized point year (P585)'
     };
 
-    function historicalPopup(name, year, wars, provenance, qid, precision = 'unknown') {
+    function historicalPopup(name, year, wars, provenance, qid, precision = 'unknown', locality) {
         const card = document.createElement('article');
         card.className = 'battle-card';
         const heading = document.createElement('div');
@@ -562,17 +562,23 @@ function installHistory(inventoryMap, historicalOverlay, history, intertestament
         const credit = element('p', null, 'popup-credit');
         credit.append(safeLink('https://www.wikidata.org/entity/' + encodeURIComponent(qid), qid), SEPARATOR);
         popupCredits(credit, false, true);
+        if (locality) {
+            card.append(element('p', locality.qualification, 'locality-qualification'));
+            const source = locality.source;
+            credit.append(SEPARATOR, 'Coordinates from ', safeLink(source.url, source.credit),
+                ' (', safeLink(source.license_url, source.license), ')');
+        }
         card.append(credit);
         return card;
     }
 
     function historicalMarker(row) {
-        const [id, qid, name, lon, lat, year, wars, provenance, precision] = row;
+        const [id, qid, name, lon, lat, year, wars, provenance, precision, locality] = row;
         if (!historicalMarkers.has(id)) {
             const marker = L.marker([lat, lon], {icon: historicalIcon, title: name, historicalId: id, qid});
             const key = String([lon, lat]);
             marker.bindPopup(() => intertestamentalMap.addNearbyLinks(
-                historicalPopup(name, year, wars, provenance, qid, precision), marker, key), {maxWidth: 390, autoPan: false});
+                historicalPopup(name, year, wars, provenance, qid, precision, locality), marker, key), {maxWidth: 390, autoPan: false});
             intertestamentalMap.register(marker, key, historicalCluster);
             historicalMarkers.set(id, marker);
         }
