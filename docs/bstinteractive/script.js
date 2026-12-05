@@ -21,7 +21,7 @@ document.addEventListener('DOMContentLoaded', () => {
     let isReferencesExpanded = false;
     let isScripturePermissionsExpanded = false;
 
-    // Built-in English fallback strings for all 29 UI keys
+    // Built-in English fallback strings
     const UI_FALLBACK_STRINGS = {
         related_books: 'Related Books',
         people_and_events: 'People & Events',
@@ -37,6 +37,10 @@ document.addEventListener('DOMContentLoaded', () => {
         switch_to_dark: 'Switch to dark mode',
         switch_to_light: 'Switch to light mode',
         color_key: 'Color key',
+        credit_ai_translation: 'AI translation',
+        credit_anonymous: 'Anonymous',
+        credit_translated_by: 'Translated by {name}',
+        credit_proofread_by: 'Proofread by {name}',
         hide_color_key: 'Hide color key',
         show_color_key: 'Show color key',
         opens_in_new_tab: '(opens in a new tab)',
@@ -59,8 +63,11 @@ document.addEventListener('DOMContentLoaded', () => {
      * and optional placeholder substitution (e.g. {book}).
      */
     function t(key, params = {}) {
-        let str = (uiTranslations[currentLang] && uiTranslations[currentLang][key]) ||
-                  (uiTranslations['en'] && uiTranslations['en'][key]) ||
+        const creditTranslations = key.startsWith('credit_') ? bstData?.translations : null;
+        let str = creditTranslations?.[currentLang]?.strings?.[key] ||
+                  uiTranslations[currentLang]?.[key] ||
+                  creditTranslations?.en?.strings?.[key] ||
+                  uiTranslations.en?.[key] ||
                   UI_FALLBACK_STRINGS[key] ||
                   key;
         if (params && typeof params === 'object') {
@@ -920,7 +927,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     /**
-     * Updates the main prototype header title, subtitle, and original graphic link
+     * Updates the main header title, credits, subtitle, and original graphic link
      * with localized strings for the active language.
      */
     function updateHeaderTranslations(currentLangData) {
@@ -936,6 +943,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 ? String(rawTitle)
                 : (enStrings.bible_structure_and_timeline || 'Bible Structure and Timeline');
         }
+
+        updateHeaderCredits(currentLangData, langStrings, enStrings);
 
         // 2. Header Subtitle: string_id "timeline_subtitle"
         const descEl = document.querySelector('.layout-prototype-header .layout-desc');
@@ -966,6 +975,37 @@ document.addEventListener('DOMContentLoaded', () => {
             linkEl.appendChild(textSpan);
             linkEl.appendChild(createExternalLinkIcon());
         }
+    }
+
+    function updateHeaderCredits(langInfo, langStrings, enStrings) {
+        const credits = document.getElementById('timeline-credits');
+        if (!credits) return;
+
+        const byline = [langStrings.by_shawn_handran, enStrings.by_shawn_handran]
+            .find(text => typeof text === 'string' && text.trim()) ?? 'by Shawn Handran';
+        const translator = langInfo.credits?.translator;
+        const proofreader = langInfo.credits?.proofreader;
+        const segments = [byline];
+
+        if (translator?.kind === 'ai') {
+            segments.push(t('credit_ai_translation'));
+        } else if (translator?.kind === 'anonymous') {
+            segments.push(t('credit_translated_by', { name: t('credit_anonymous') }));
+        } else if (translator?.kind === 'named' && translator.text?.trim()) {
+            segments.push(translator.text);
+        }
+
+        if (proofreader?.kind === 'anonymous') {
+            segments.push(t('credit_proofread_by', { name: t('credit_anonymous') }));
+        } else if (proofreader?.kind === 'named' && proofreader.text?.trim()) {
+            segments.push(proofreader.text);
+        }
+
+        credits.replaceChildren(...segments.map(text => {
+            const segment = document.createElement('bdi');
+            segment.textContent = text;
+            return segment;
+        }));
     }
 
     /**
