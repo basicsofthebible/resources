@@ -36,6 +36,15 @@
 <body>
     <header class="sticky-header">
         <div class="header-content">
+            <a class="header-toggle-btn home-link" href="https://basicsofthebible.org"
+                aria-label="Basics of the Bible home">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"
+                    focusable="false">
+                    <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1z"></path>
+                    <path d="M9 21v-7h6v7"></path>
+                </svg>
+            </a>
             <div class="language-selector-wrapper">
                 <label for="language-select" class="visually-hidden">Select language</label>
                 <select id="language-select" class="compact-select-overlay" aria-label="Select language"
@@ -125,6 +134,7 @@
         <section class="layout-prototype-panel" aria-labelledby="timeline-main-heading">
             <div class="layout-prototype-header">
                 <h2 id="timeline-main-heading">Bible Structure and Timeline</h2>
+                <p id="timeline-credits" class="layout-credits"></p>
                 <p class="layout-desc">A visual guide that illustrates the structure of the Bible, arranged
                     chronologically.</p>
                 <div class="header-original-graphic-container">
@@ -152,7 +162,7 @@
                 class="footer-link">basicsofthebible.org</a></p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
     <script>
         document.getElementById('footer-year').textContent = new Date().getFullYear();
     </script>
