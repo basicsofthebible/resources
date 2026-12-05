@@ -3805,6 +3805,7 @@
     "en": {
       "language_name": "English",
       "text_direction": "ltr",
+      "credits": {},
       "strings": {
         "bible_structure_and_timeline": "Bible Structure and Timeline",
         "basics_of_the_bible": "Basics of the Bible",
@@ -3898,8 +3899,6 @@
         "present": "Present",
         "future": "Future",
         "bc_before_christ": "bc [before Christ]",
-        "translated_by": "Translated by [name of translator]",
-        "proofreader_verified_by": "Proofreader/Verified by [name of reviewer]",
         "date_unknown_2000_bc": "? - 2000bc",
         "date_1500_bc": "1500bc",
         "date_1400_bc": "1400bc",
@@ -4347,6 +4346,7 @@
     "ar": {
       "language_name": "العربية",
       "text_direction": "rtl",
+      "credits": {},
       "strings": {
         "bible_structure_and_timeline": "الترتيب الزمني والهيكلي الكتاب المقدس",
         "basics_of_the_bible": "أساسيات الكتاب المقدس",
@@ -4440,8 +4440,6 @@
         "present": "الحاضر",
         "future": "المستقبل",
         "bc_before_christ": "ق.م (قبل المسيح",
-        "translated_by": ")تمت الترجمة بواسطة (",
-        "proofreader_verified_by": "تمت المراجعة بواسطة ()",
         "date_unknown_2000_bc": "? - 2000 ق.م",
         "date_1500_bc": "1500 ق.م",
         "date_1400_bc": "1400 ق.م",
@@ -4889,6 +4887,11 @@
     "id": {
       "language_name": "Bahasa Indonesia",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "ai"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "Struktur dan Kronologi Alkitab",
         "basics_of_the_bible": "Dasar-dasar Alkitab",
@@ -4982,8 +4985,6 @@
         "present": "Saat ini",
         "future": "Masa depan",
         "bc_before_christ": "SM [Sebelum Masehi]",
-        "translated_by": "Diterjemahkan oleh [nama penerjemah]",
-        "proofreader_verified_by": "Diperiksa oleh/Disahkan oleh [nama pemeriksa]",
         "date_unknown_2000_bc": "? - 2000 SM",
         "date_1500_bc": "1500 SM",
         "date_1400_bc": "1400 SM",
@@ -5431,6 +5432,7 @@
     "bn": {
       "language_name": "বাংলা",
       "text_direction": "ltr",
+      "credits": {},
       "strings": {
         "bible_structure_and_timeline": "বাইবেলের গঠন ও সময়রেখা",
         "basics_of_the_bible": "বাইবেলের মৌলিক বিষয়সমূহ",
@@ -5524,8 +5526,6 @@
         "present": "বর্তমান",
         "future": "ভবিষ্যত",
         "bc_before_christ": "খ্রিপূ",
-        "translated_by": "[অনুবাদকের নাম] কর্তৃক অনুবাদিত",
-        "proofreader_verified_by": "[পর্যালোচকের নাম] কর্তৃক প্রুফ রিডিং/যাচাই করা",
         "date_unknown_2000_bc": "? - 2000 খ্রিপূ",
         "date_1500_bc": "1500 খ্রিপূ",
         "date_1400_bc": "1400 খ্রিপূ",
@@ -5973,6 +5973,12 @@
     "fa": {
       "language_name": "فارسی",
       "text_direction": "rtl",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "ترجمه توسط مهدی براتی"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "ساختار و نمودار زمانی کتاب مقدس",
         "basics_of_the_bible": "اصول اولیه کتاب مقدس",
@@ -6066,8 +6072,6 @@
         "present": "زمان حال",
         "future": "آینده",
         "bc_before_christ": "[پیش از میلاد [ق.م..",
-        "translated_by": "ترجمه توسط مهدی براتی",
-        "proofreader_verified_by": "تایید شده توسط Name",
         "date_unknown_2000_bc": "? - 2000 ق.م",
         "date_1500_bc": "1500 ق.م",
         "date_1400_bc": "1400 ق.م",
@@ -6515,6 +6519,16 @@
     "fr": {
       "language_name": "Français",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "Traduit par (Libère Ndacayisaba)"
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "Editeur/Vérifié par (Marie-Ange Eyoum)"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "Structure Biblique et Chronologie",
         "basics_of_the_bible": "Essentiels de la Bible",
@@ -6608,8 +6622,6 @@
         "present": "Présent",
         "future": "Future",
         "bc_before_christ": "av. J.-C.",
-        "translated_by": "Traduit par (Libère Ndacayisaba)",
-        "proofreader_verified_by": "Editeur/Vérifié par (Marie-Ange Eyoum)",
         "date_unknown_2000_bc": "? - 2000 av. J.-C.",
         "date_1500_bc": "1500 av. J.-C.",
         "date_1400_bc": "1400 av. J.-C.",
@@ -7057,6 +7069,12 @@
     "de": {
       "language_name": "Deutsch",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "Übersetzt von Jan Sassmannshausen"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "Gliederung und Zeitleiste der Bibel",
         "basics_of_the_bible": "Grundlagen der Bibel",
@@ -7150,8 +7168,6 @@
         "present": "Gegenwart",
         "future": "Zukunft",
         "bc_before_christ": "vChr [vor Christus]",
-        "translated_by": "Übersetzt von Jan Sassmannshausen",
-        "proofreader_verified_by": "none",
         "date_unknown_2000_bc": "? - 2000 vChr",
         "date_1500_bc": "1500 vChr",
         "date_1400_bc": "1400 vChr",
@@ -7599,6 +7615,11 @@
     "hi": {
       "language_name": "हिन्दी",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "ai"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "बाइबिल संरचना और समयरेखा",
         "basics_of_the_bible": "बाइबल की मूल बातें ",
@@ -7692,8 +7713,6 @@
         "present": "वर्तमान",
         "future": "भविष्य",
         "bc_before_christ": "ईपू",
-        "translated_by": "अनुवादक",
-        "proofreader_verified_by": "सुधारक/सत्यापित करने वाला",
         "date_unknown_2000_bc": "? - 2000 ईपू",
         "date_1500_bc": "1500 ईपू",
         "date_1400_bc": "1400 ईपू",
@@ -8141,6 +8160,14 @@
     "hu": {
       "language_name": "Magyar",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "anonymous"
+        },
+        "proofreader": {
+          "kind": "anonymous"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "A Biblia felépítése és időrendje",
         "basics_of_the_bible": "A Biblia alapjai",
@@ -8234,8 +8261,6 @@
         "present": "Jelen",
         "future": "Jövő",
         "bc_before_christ": "Kr. e.",
-        "translated_by": "névtelen",
-        "proofreader_verified_by": "névtelen",
         "date_unknown_2000_bc": "Kr. e. ? - 2000",
         "date_1500_bc": "Kr. e. 1500",
         "date_1400_bc": "Kr. e. 1400",
@@ -8683,6 +8708,7 @@
     "it": {
       "language_name": "Italiano",
       "text_direction": "ltr",
+      "credits": {},
       "strings": {
         "bible_structure_and_timeline": "Struttura e linea cronologica della Bibbia",
         "basics_of_the_bible": "Princìpi fondamentali della Bibbia",
@@ -8776,8 +8802,6 @@
         "present": "Presente",
         "future": "Futuro",
         "bc_before_christ": "A.C (avanti Cristo)",
-        "translated_by": "Tradotto da (Nome di traduttore)",
-        "proofreader_verified_by": "Revisionato/Verificato da [nome del revisore]",
         "date_unknown_2000_bc": "? - 2000 A.C.",
         "date_1500_bc": "1500 A.C.",
         "date_1400_bc": "1400 A.C.",
@@ -9225,6 +9249,16 @@
     "ja": {
       "language_name": "日本語",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "翻訳者：[ジョン ギブス]"
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "校正者：[伊藤菜月]"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "聖書の構造と時系列",
         "basics_of_the_bible": "聖書の基本",
@@ -9318,8 +9352,6 @@
         "present": "現在",
         "future": "未来",
         "bc_before_christ": "紀元前",
-        "translated_by": "翻訳者：[ジョン ギブス]",
-        "proofreader_verified_by": "校正者：[伊藤菜月]",
         "date_unknown_2000_bc": "紀元前? - 2000",
         "date_1500_bc": "紀元前1500",
         "date_1400_bc": "紀元前1400",
@@ -9767,6 +9799,7 @@
     "km": {
       "language_name": "ខ្មែរ",
       "text_direction": "ltr",
+      "credits": {},
       "strings": {
         "bible_structure_and_timeline": "រចនាសម្ព័ននិងពេលវេលា",
         "basics_of_the_bible": "មូលដ្ឋានគ្រឹះ​នៃ​ព្រះ​គម្ពីរ​",
@@ -9860,8 +9893,6 @@
         "present": "បច្ចុប្បន្ន​",
         "future": "អនាគត​",
         "bc_before_christ": "មុនគ្រីស្តសករាជ​",
-        "translated_by": "បានបកប្រែដោយ(ឈ្មោះរបស់អ្នកបកប្រែ)",
-        "proofreader_verified_by": "អានភស្តុតាងដោយ(ឈ្មោះអ្នកអានភស្តុតាង)",
         "date_unknown_2000_bc": "? - 2000 មុនគ្រីស្តសករាជ",
         "date_1500_bc": "1500 មុនគ្រីស្តសករាជ",
         "date_1400_bc": "1400 មុនគ្រីស្តសករាជ",
@@ -10309,6 +10340,16 @@
     "ko": {
       "language_name": "한국어",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "번역: 김정우"
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "교정자: 이은아"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "성경의 구조와 연대기",
         "basics_of_the_bible": "성경의 기초",
@@ -10402,8 +10443,6 @@
         "present": "현재",
         "future": "미래",
         "bc_before_christ": "기원전",
-        "translated_by": "번역: 김정우",
-        "proofreader_verified_by": "교정자: 이은아",
         "date_unknown_2000_bc": "기원전 ? - 2000",
         "date_1500_bc": "기원전 1500",
         "date_1400_bc": "기원전 1400",
@@ -10851,6 +10890,16 @@
     "pt": {
       "language_name": "Português",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "Traduzido por Raul Alarcão Jr."
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "Revisado/Corrigido por Pedro Orlow"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "Estrutura Biblica e Cronologia",
         "basics_of_the_bible": "Fundamentos Biblicos",
@@ -10944,8 +10993,6 @@
         "present": "Presente",
         "future": "Futuro",
         "bc_before_christ": "A.C. Antes de Cristo",
-        "translated_by": "Traduzido por Raul Alarcão Jr.",
-        "proofreader_verified_by": "Revisado/Corrigido por Pedro Orlow",
         "date_unknown_2000_bc": "? - 2000 A.C.",
         "date_1500_bc": "1500 A.C.",
         "date_1400_bc": "1400 A.C.",
@@ -11393,6 +11440,16 @@
     "ru": {
       "language_name": "Русский",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "Перевод: ИБН"
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "Корректеровка: АВБ"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "Библейская Структура и Историческая Линия",
         "basics_of_the_bible": "Основы Библии",
@@ -11486,8 +11543,6 @@
         "present": "Настоящее",
         "future": "Будущее",
         "bc_before_christ": "до н.э.",
-        "translated_by": "Перевод: ИБН",
-        "proofreader_verified_by": "Корректеровка: АВБ",
         "date_unknown_2000_bc": "? - 2000 до н.э.",
         "date_1500_bc": "1500 до н.э.",
         "date_1400_bc": "1400 до н.э.",
@@ -11935,6 +11990,16 @@
     "es": {
       "language_name": "Español",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "Traducido por Aura Esterly"
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "Corrector de pruebas / Verificado por Clare Chung"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "Estructura Biblica y Cronograma",
         "basics_of_the_bible": "Fundamentos de la Biblia",
@@ -12028,8 +12093,6 @@
         "present": "Presente",
         "future": "Futuro",
         "bc_before_christ": "a.C.",
-        "translated_by": "Traducido por Aura Esterly",
-        "proofreader_verified_by": "Corrector de pruebas / Verificado por Clare Chung",
         "date_unknown_2000_bc": "? - 2000 a.C.",
         "date_1500_bc": "1500 a.C.",
         "date_1400_bc": "1400 a.C.",
@@ -12477,6 +12540,12 @@
     "ta": {
       "language_name": "தமிழ்",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "மொழிபெயர்த்தவர் [மெலிற்றா & மெல்கி]"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "வேதாகம கட்டமைப்பும் காலவரிசையும்",
         "basics_of_the_bible": "வேதாகம அடிப்படைகள்",
@@ -12570,8 +12639,6 @@
         "present": "நிகழ்காலம்",
         "future": "எதிர்காலம்",
         "bc_before_christ": "கி.மு [கிறிஸ்துவிற்கு முன்]",
-        "translated_by": "மொழிபெயர்த்தவர் [மெலிற்றா & மெல்கி]",
-        "proofreader_verified_by": "சரிபார்த்தவர் []",
         "date_unknown_2000_bc": "? - 2000 கி.மு",
         "date_1500_bc": "1500 கி.மு",
         "date_1400_bc": "1400 கி.மு",
@@ -13019,6 +13086,15 @@
     "th": {
       "language_name": "ไทย",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "ai"
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "ผู้ตรวจทาน/ตรวจสอบโดย เนตรทราย แฮนเดรน"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "โครงสร้างและช่วงเวลาในพระคัมภีร์",
         "basics_of_the_bible": "พื้นฐานของพระคัมภีร์ ",
@@ -13112,8 +13188,6 @@
         "present": "ปัจจุบัน",
         "future": "อนาคต",
         "bc_before_christ": "ก่อนคริสต์ศักราช ",
-        "translated_by": "แปลโดย [ชื่อของผู้แปล]",
-        "proofreader_verified_by": "ผู้ตรวจทาน/ตรวจสอบโดย เนตรทราย แฮนเดรน",
         "date_unknown_2000_bc": "? - 2000 ก่อนคริสต์ศักราช",
         "date_1500_bc": "1500 ก่อนคริสต์ศักราช",
         "date_1400_bc": "1400 ก่อนคริสต์ศักราช",
@@ -13561,6 +13635,12 @@
     "vi": {
       "language_name": "Tiếng Việt",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "Được dịch bởi Hương Phạm"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "Cấu trúc của Kinh Thánh và thời gian về các sự kiện",
         "basics_of_the_bible": "Cơ bản về Kinh Thánh",
@@ -13654,8 +13734,6 @@
         "present": "Hiện tại",
         "future": "Tương lai",
         "bc_before_christ": "Trước Công Nguyên",
-        "translated_by": "Được dịch bởi Hương Phạm",
-        "proofreader_verified_by": "none",
         "date_unknown_2000_bc": "? - 2000 Trước Công Nguyên",
         "date_1500_bc": "1500 Trước Công Nguyên",
         "date_1400_bc": "1400 Trước Công Nguyên",
@@ -14103,6 +14181,16 @@
     "zh-CN": {
       "language_name": "简体中文",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "翻译者:洪嘉汉，刘思圆"
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "校正者:赵恬"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "圣经架构与时间表",
         "basics_of_the_bible": "圣经的基础",
@@ -14196,8 +14284,6 @@
         "present": "现在",
         "future": "未来",
         "bc_before_christ": "公元前",
-        "translated_by": "翻译者:洪嘉汉，刘思圆",
-        "proofreader_verified_by": "校正者:赵恬",
         "date_unknown_2000_bc": "公元前? - 2000",
         "date_1500_bc": "公元前1500",
         "date_1400_bc": "公元前1400",
@@ -14645,6 +14731,16 @@
     "zh-pinyin": {
       "language_name": "Pīnyīn",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "fān yì zhě:Hóng Jiā Hàn，Liú Sī Yuán"
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "jiào zhèng zhě:Zhào Tián, Mǎ\nlǎo shī 马老师"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "shèng jīng jià gòu yǔ shí jiàn biǎo",
         "basics_of_the_bible": "shèng jīng de jī chǔ",
@@ -14738,8 +14834,6 @@
         "present": "xiàn zài",
         "future": "wèi lái",
         "bc_before_christ": "gōng yuán qián",
-        "translated_by": "fān yì zhě:Hóng Jiā Hàn，Liú Sī Yuán",
-        "proofreader_verified_by": "jiào zhèng zhě:Zhào Tián, Mǎ\nlǎo shī 马老师",
         "date_unknown_2000_bc": "gōng yuán qián ? - 2000",
         "date_1500_bc": "gōng yuán qián 1500",
         "date_1400_bc": "gōng yuán qián 1400",
@@ -15187,6 +15281,16 @@
     "zh-TW": {
       "language_name": "繁體中文",
       "text_direction": "ltr",
+      "credits": {
+        "translator": {
+          "kind": "named",
+          "text": "翻譯者:洪嘉漢，劉思圓"
+        },
+        "proofreader": {
+          "kind": "named",
+          "text": "校正者:趙恬"
+        }
+      },
       "strings": {
         "bible_structure_and_timeline": "聖經架構與時間表",
         "basics_of_the_bible": "聖經的基礎",
@@ -15280,8 +15384,6 @@
         "present": "現在",
         "future": "未來",
         "bc_before_christ": "啟示錄",
-        "translated_by": "翻譯者:洪嘉漢，劉思圓",
-        "proofreader_verified_by": "校正者:趙恬",
         "date_unknown_2000_bc": "公元前? - 2000",
         "date_1500_bc": "公元前1500",
         "date_1400_bc": "公元前1400",
