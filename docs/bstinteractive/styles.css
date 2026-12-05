@@ -560,6 +560,17 @@ body[dir="rtl"] .selector-wrapper {
     letter-spacing: -0.02em;
 }
 
+.layout-credits {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.125rem 0.75rem;
+    margin-block: 0.25rem 0.5rem;
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+}
+
 .layout-desc {
     color: var(--text-secondary);
     font-size: 0.95rem;
@@ -1415,6 +1426,23 @@ body[dir="rtl"] .card-actions {
 .header-toggle-btn:focus-visible {
     border-color: var(--border-primary);
     box-shadow: 0 0 0 2px var(--focus-ring);
+}
+
+.home-link {
+    width: 44px;
+    height: 44px;
+    transition-property: background-color, border-color, color, box-shadow;
+}
+
+.home-link:focus-visible {
+    outline: 2px solid transparent;
+    outline-offset: 2px;
+}
+
+[dir="rtl"] .home-link {
+    /* Keep Home on the physical left while the other controls follow the language direction. */
+    order: 1;
+    margin-right: auto;
 }
 
 .header-toggle-btn.active {
