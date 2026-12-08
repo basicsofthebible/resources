@@ -2,6 +2,8 @@
 
 This folder contains notebook-based translation workflows for different source formats.
 
+> **New to running Python locally?** Start with the [Quick-Start Guide (Windows & macOS)](QUICKSTART.md) for step-by-step setup using VS Code and `uv`.
+
 ## Current folders
 
 ### `svg`

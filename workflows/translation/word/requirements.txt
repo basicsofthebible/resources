@@ -1,0 +1,16 @@
+# Offline, helper, and export dependencies for the Word translation workflow.
+# Python 3.11 is recommended.
+python-docx
+matplotlib
+pandas
+python-dotenv
+tiktoken
+langid
+openpyxl
+ipykernel
+
+# Live-provider SDKs are kept separate because offline stages (Notebooks 0, 3, 6)
+# run without them. Install only the SDKs for the live stages you enable:
+#   uv pip install google-genai    # Notebooks 1-2 (Gemini primary translation)
+#   uv pip install openai          # Notebooks 4-5 (OpenAI evaluation)
+#   uv pip install anthropic       # Notebook 5 (optional Claude fallback)

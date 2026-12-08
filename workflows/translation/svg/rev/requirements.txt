@@ -1,0 +1,15 @@
+# Offline, helper, and review-export dependencies for the Revelation SVG workflow.
+# Python 3.11 is recommended.
+# Note: IPython (used in 00_open_and_inspect_svg.ipynb) is installed with ipykernel.
+lxml
+pandas
+openpyxl
+tabulate
+python-dotenv
+httpx
+ipykernel
+
+# Live-provider SDK is kept separate because 00_open_and_inspect_svg.ipynb and
+# 02_finalize_bible_reference_abbreviations.ipynb run offline without it.
+# Install when ready to run 01_translate_svg.ipynb:
+#   uv pip install google-genai

@@ -2,7 +2,22 @@
 
 This folder contains an example notebook-based workflow for translating styled Word documents with multiple LLM stages while preserving document structure as much as possible.
 
-Create a `.env` file in this folder and store the required API keys there before running the notebooks. This workflow expects model credentials to be loaded from environment variables, not entered directly into the notebook code.
+Create a `.env` file in this folder and store the required API keys there before running the live translation, evaluation, or fallback notebooks. This workflow expects model credentials to be loaded from environment variables, not entered directly into the notebook code.
+
+## Requirements and installation
+
+See the [Translation Quick-Start Guide](../QUICKSTART.md) for VS Code and `uv` installation. From this `word/` folder, create a Python 3.11 environment and install the offline, helper, and export dependencies from [requirements.txt](requirements.txt) (which includes `ipykernel`):
+
+```shell
+uv venv --python 3.11
+uv pip install -r requirements.txt
+```
+
+Offline notebooks (`0`, `3`, and `6`) run without live-provider SDKs. When you are ready to run the live LLM stages, install the SDKs for the stages you plan to use:
+
+```shell
+uv pip install google-genai openai anthropic
+```
 
 ## Model configuration note
 
@@ -207,6 +222,7 @@ word/
 ├── 4_evaluate_primary_translation.ipynb  
 ├── 5_fallback_translation.ipynb  
 ├── 6_finalize_translation.ipynb  
+├── requirements.txt  
 └── workflow_helpers.py  
 
 ## Intended usage

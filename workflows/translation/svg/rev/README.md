@@ -114,6 +114,7 @@ rev/
 ├── 01_translate_svg.ipynb
 ├── 02_finalize_bible_reference_abbreviations.ipynb
 ├── README.md
+├── requirements.txt
 ├── bible_reference_helpers.py
 ├── Illustrator_svg_settings.jpg
 ├── svg_source_files/
@@ -123,19 +124,18 @@ rev/
 
 ## Python Dependencies
 
-The notebooks are intended to be run from a local Python/Jupyter environment with access to a local `.env` file containing `GEMINI_API_KEY`. The local `.env` file is ignored by git and should not be published.
+See the [Translation Quick-Start Guide](../../QUICKSTART.md) for VS Code and `uv` installation. From this `rev/` folder, create a Python 3.11 environment and install the offline, helper, and review-export dependencies from [requirements.txt](requirements.txt) (which includes `ipykernel` and `IPython`):
 
-In addition to standard Python libraries, the notebooks use packages such as:
+```shell
+uv venv --python 3.11
+uv pip install -r requirements.txt
+```
 
-- `pandas`
-- `lxml`
-- `python-dotenv`
-- `google-genai`
-- `httpx`
-- `openpyxl`
-- `IPython`
+`00_open_and_inspect_svg.ipynb` and `02_finalize_bible_reference_abbreviations.ipynb` run completely offline. When you are ready to run live Gemini translation (`01_translate_svg.ipynb`), also install the Gemini SDK and provide `GEMINI_API_KEY` in a local `.env` file (ignored by git and never published):
 
-This repository does not currently include a dedicated requirements file for this example. The workflow was run locally in an Anaconda/Jupyter environment.
+```shell
+uv pip install google-genai
+```
 
 ## Licensing Note
 

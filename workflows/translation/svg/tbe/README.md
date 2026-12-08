@@ -69,6 +69,21 @@ Typical outputs include:
 
 A local `.env` file is used for API credentials when running the translation notebook. Do not commit `.env` to the repository.
 
+## Requirements and installation
+
+See the [Translation Quick-Start Guide](../../QUICKSTART.md) for VS Code and `uv` installation. From this `tbe/` folder, create a Python 3.11 environment and install the offline, helper, and review-export dependencies from [requirements.txt](requirements.txt) (which includes `ipykernel`):
+
+```shell
+uv venv --python 3.11
+uv pip install -r requirements.txt
+```
+
+`00_open_and_inspect_svg.ipynb` runs completely offline. When you are ready to run live Gemini translation (`01_translate_svg.ipynb`), also install:
+
+```shell
+uv pip install google-genai
+```
+
 ## Expected working structure
 
 ```text
@@ -76,6 +91,7 @@ tbe/
 ├── 00_open_and_inspect_svg.ipynb
 ├── 01_translate_svg.ipynb
 ├── README.md
+├── requirements.txt
 ├── svg_source_files/
 ├── json_files/
 ├── svg_output_files/

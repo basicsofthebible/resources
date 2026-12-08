@@ -8,7 +8,7 @@ This directory contains a two-step notebook workflow for extracting text from SV
 - `00_open_and_inspect_svg.ipynb`  
   Opens SVG files, extracts text elements, filters out non-translation items such as numeric-only content, and writes translation-unit JSON files.
 
-- `01_translation_svg.ipynb`  
+- `01_translate_svg.ipynb`  
   Loads translation units, sends them to an LLM in packetized JSON requests, validates and saves translated JSON output, and applies translations back into SVG files.
 
 ### Subdirectories
@@ -40,7 +40,7 @@ Main output:
 ### Step 2 — Translate and reinsert text
 Run:
 
-- `01_translation_svg.ipynb`
+- `01_translate_svg.ipynb`
 
 This notebook:
 - loads `translation_units.json`
@@ -56,13 +56,29 @@ Typical outputs include:
 - timestamped translated SVG files in `svg_output_files/`
 - CSV / XLSX / Markdown review tables in `svg_output_files/`
 
+## Requirements and installation
+
+See the [Translation Quick-Start Guide](../../QUICKSTART.md) for VS Code and `uv` installation. From this `bst/` folder, create a Python 3.11 environment and install the offline, helper, and review-export dependencies from [requirements.txt](requirements.txt) (which includes `ipykernel`):
+
+```shell
+uv venv --python 3.11
+uv pip install -r requirements.txt
+```
+
+`00_open_and_inspect_svg.ipynb` runs completely offline. When you are ready to run live Gemini translation (`01_translate_svg.ipynb`), also install:
+
+```shell
+uv pip install google-genai
+```
+
 ## Expected working structure
 
 ```text
 bst/
 ├── 00_open_and_inspect_svg.ipynb
-├── 01_translation_svg.ipynb
+├── 01_translate_svg.ipynb
 ├── README.md
+├── requirements.txt
 ├── .env
 ├── svg_source_files/
 ├── json_files/
