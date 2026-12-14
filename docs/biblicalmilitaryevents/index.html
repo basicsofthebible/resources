@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <link rel="icon" href="./favicon.ico">
   <title>Biblical Military Events</title>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
@@ -15,16 +15,26 @@
 </head>
 <body>
   <main id="map" aria-label="Biblical Military Events map"></main>
-  <header class="battle-overlay battle-title">
-    <h1>Biblical Military Events</h1>
-    <p class="map-subtitle">Explore biblical battles in their geographical and historical context.</p>
-    <div class="title-actions">
-      <button id="about-open" type="button" aria-haspopup="dialog">About this map</button>
-      <a href="https://basicsofthebible.org/projects/biblicalmilitaryevents/">Project page</a>
-      <a href="https://basicsofthebible.org/">Home</a>
+  <div class="map-interface">
+    <header class="battle-overlay battle-title">
+      <h1>Biblical Military Events</h1>
+      <p class="map-subtitle">Explore biblical battles in their geographical and historical context.</p>
+      <div class="title-actions">
+        <button id="about-open" type="button" aria-haspopup="dialog" aria-label="About this map"><span class="about-label">About this map</span><span class="about-icon" aria-hidden="true">ⓘ</span></button>
+        <a href="https://basicsofthebible.org/projects/biblicalmilitaryevents/">Project page</a>
+        <a href="https://basicsofthebible.org/">Home</a>
+      </div>
+      <p id="map-status" role="status">Loading map data…</p>
+    </header>
+    <div class="compact-controls" hidden>
+      <div class="compact-toolbar" role="group" aria-label="Map controls">
+        <button id="compact-layers-button" type="button" aria-expanded="false" aria-controls="compact-layers">Layers</button>
+        <button id="compact-filters-button" type="button" aria-expanded="false" aria-controls="compact-filters" hidden>Filters</button>
+      </div>
+      <section id="compact-layers" class="compact-panel" aria-labelledby="compact-layers-button" hidden></section>
+      <section id="compact-filters" class="compact-panel" aria-labelledby="compact-filters-button" hidden></section>
     </div>
-    <p id="map-status" role="status">Loading map data…</p>
-  </header>
+  </div>
   <aside class="battle-overlay battle-legend" aria-label="Map legend">
     <ul id="map-legend"></ul>
     <p>Markers indicate localities, not necessarily exact battlefields.</p>
@@ -35,6 +45,7 @@
       <form method="dialog"><button type="submit" autofocus>Close</button></form>
     </header>
     <div class="about-content" tabindex="0" role="region" aria-label="Map information">
+      <div class="compact-about-intro"><nav aria-label="Related pages"></nav></div>
       <p>Compare recorded biblical events with curated intertestamental events and other battles from the same broad historical periods. This inventory is selective and does not represent every biblical or historical military event.</p>
       <h3>Coverage</h3>
       <ul id="about-coverage"></ul>
