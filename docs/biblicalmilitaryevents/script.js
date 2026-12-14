@@ -243,7 +243,7 @@ async function initializeMap() {
         const marker = L.marker([lat, lon], {
             icon, title: props.event_name, keyboard: true, inventoryEventId: props.event_id,
             inventoryGeoId: feature.id, approvalDisposition: approval
-        }).bindPopup(() => biblicalPopup(props, catalog, descriptions.get(props.event_id)), {maxWidth: 390})
+        }).bindPopup(eventPopup(() => biblicalPopup(props, catalog, descriptions.get(props.event_id))))
           .bindTooltip(element('span', props.event_name));
         biblicalMarkers[approval].push(marker);
         bounds.push([lat, lon]);
@@ -259,7 +259,7 @@ async function initializeMap() {
     const intertestamentalMap = installIntertestamental(map, intertestamental);
     const layers = {...groups, intertestamental: intertestamentalMap.cluster, historical: historicalOverlay};
     const overlays = Object.fromEntries(Object.entries(LAYERS).map(([key, entry]) => [entry.label, layers[key]]));
-    L.control.layers(baseLayers, overlays, {position: 'topright', collapsed: false}).addTo(map);
+    const layerControl = L.control.layers(baseLayers, overlays, {position: 'topright', collapsed: false}).addTo(map);
     map.on('overlayadd overlayremove', event => {
         const approval = Object.keys(groups).find(key => groups[key] === event.layer);
         if (!approval) return;
@@ -269,18 +269,7 @@ async function initializeMap() {
     const historyMap = installHistory(map, historicalOverlay, history, intertestamentalMap);
     renderAbout(inventory, mappedEvents, biblicalMarkers, history, intertestamental, catalog);
     document.getElementById('map-status').hidden = true;
-    // Keep the mobile overlays clear of controls whose height varies with wrapping.
-    const measuredPanels = new Map([
-        [document.querySelector('.battle-legend'), '--legend-height'],
-        [document.querySelector('.battle-title'), '--title-height'],
-        [document.querySelector('.leaflet-control-layers'), '--layers-height']
-    ]);
-    const updateHeight = panel => document.body.style.setProperty(measuredPanels.get(panel), panel.offsetHeight + 'px');
-    const observer = new ResizeObserver(entries => entries.forEach(({target}) => updateHeight(target)));
-    for (const panel of measuredPanels.keys()) {
-        updateHeight(panel);
-        observer.observe(panel);
-    }
+    installCompactControls(map, layerControl, historicalOverlay);
     return {map, layers, biblicalCluster, historyMap, catalog, features, inventory, history, intertestamentalMap};
 }
 
@@ -362,8 +351,7 @@ function installIntertestamental(map, data) {
         const [lon, lat] = feature.geometry.coordinates;
         const key = String(feature.geometry.coordinates);
         const marker = L.marker([lat, lon], {icon, title: props.name, intertestamentalQid: props.qid});
-        marker.bindPopup(() => addNearbyLinks(intertestamentalPopup(props), marker, key),
-            {maxWidth: 390, autoPan: false});
+        marker.bindPopup(eventPopup(() => addNearbyLinks(intertestamentalPopup(props), marker, key), false));
         marker.bindTooltip(element('span', props.name));
         register(marker, key, cluster);
         return marker;
@@ -577,8 +565,8 @@ function installHistory(inventoryMap, historicalOverlay, history, intertestament
         if (!historicalMarkers.has(id)) {
             const marker = L.marker([lat, lon], {icon: historicalIcon, title: name, historicalId: id, qid});
             const key = String([lon, lat]);
-            marker.bindPopup(() => intertestamentalMap.addNearbyLinks(
-                historicalPopup(name, year, wars, provenance, qid, precision, locality), marker, key), {maxWidth: 390, autoPan: false});
+            marker.bindPopup(eventPopup(() => intertestamentalMap.addNearbyLinks(
+                historicalPopup(name, year, wars, provenance, qid, precision, locality), marker, key), false));
             intertestamentalMap.register(marker, key, historicalCluster);
             historicalMarkers.set(id, marker);
         }
@@ -686,6 +674,293 @@ const aboutButton = document.getElementById('about-open');
 const aboutDialog = document.getElementById('map-about');
 aboutButton.addEventListener('click', () => aboutDialog.showModal());
 aboutDialog.addEventListener('close', () => aboutButton.focus());
+
+const compactViewport = window.matchMedia('(max-width: 767px), (max-height: 540px)');
+const desktopPopupPan = new WeakMap();
+
+function eventPopup(content, autoPan = true) {
+    const popup = L.popup({maxWidth: 390, autoPan}).setContent(content);
+    desktopPopupPan.set(popup, autoPan);
+    popup.on('contentupdate', () => {
+        // Leaflet measures and auto-pans immediately after this event.
+        popup.options.autoPan = !compactViewport.matches && autoPan;
+    });
+    return popup;
+}
+
+function installCompactPopups(map) {
+    const mapContainer = map.getContainer();
+    const mapInterface = document.querySelector('.map-interface');
+    const controls = ['.battle-title', '.compact-toolbar', '.leaflet-control-zoom']
+        .map(selector => document.querySelector(selector));
+    const attribution = mapContainer.querySelector('.leaflet-control-attribution');
+    const keyboardPopups = new WeakSet();
+    let currentPopup = null;
+    let frame = 0;
+    let zooming = false;
+    let panOnOpen = false;
+
+    function popupRoom() {
+        const area = mapInterface.getBoundingClientRect();
+        return {
+            left: area.left,
+            right: area.right,
+            top: Math.max(...controls.map(control => control.getBoundingClientRect().bottom)) + 6,
+            bottom: Math.min(area.bottom, attribution.getBoundingClientRect().top - 6)
+        };
+    }
+
+    function fitPopup(panOnOpen) {
+        if (!currentPopup) return;
+        const popup = currentPopup;
+        const container = popup.getElement();
+        const card = container.querySelector('.battle-card');
+        const compact = compactViewport.matches;
+        popup.options.autoPan = !compact && desktopPopupPan.get(popup);
+        if (!compact) {
+            card.removeAttribute('tabindex');
+            return;
+        }
+        card.tabIndex = 0;
+        const room = popupRoom();
+        container.style.setProperty('--popup-room-width', room.right - room.left + 'px');
+        container.style.setProperty('--popup-room-height', Math.max(0, room.bottom - room.top) + 'px');
+        container.style.removeProperty('--popup-shift-x');
+        container.style.removeProperty('--popup-shift-y');
+
+        const anchor = map.latLngToContainerPoint(popup.getLatLng()).x + mapContainer.getBoundingClientRect().left;
+        const bounds = container.getBoundingClientRect();
+        const centerShift = anchor - (bounds.left + bounds.right) / 2;
+        const tipBottom = container.querySelector('.leaflet-popup-tip-container').getBoundingClientRect().bottom;
+        const x = Math.max(room.left - bounds.left - centerShift,
+            Math.min(0, room.right - bounds.right - centerShift));
+        const y = Math.max(room.top - bounds.top, Math.min(0, room.bottom - tipBottom));
+
+        if (panOnOpen && (Math.abs(x) >= 1 || Math.abs(y) >= 1)) {
+            // Move the marker with the popup on open. Resizes and reflows keep the map view.
+            const dx = Math.round(x);
+            const dy = Math.round(y);
+            map.fire('autopanstart');
+            map.panBy([-dx, -dy], {animate: false});
+            container.style.setProperty('--popup-shift-x', centerShift + x - dx + 'px');
+            container.style.setProperty('--popup-shift-y', y - dy + 'px');
+            container.removeAttribute('data-popup-detached');
+        } else {
+            container.style.setProperty('--popup-shift-x', centerShift + x + 'px');
+            container.style.setProperty('--popup-shift-y', y + 'px');
+            container.toggleAttribute('data-popup-detached', Math.abs(x) >= 1 || Math.abs(y) >= 1);
+        }
+    }
+
+    function scheduleFit() {
+        if (!currentPopup || frame || zooming) return;
+        frame = requestAnimationFrame(() => {
+            frame = 0;
+            if (zooming) return;
+            const pan = panOnOpen;
+            panOnOpen = false;
+            fitPopup(pan);
+        });
+    }
+
+    const popupSize = new ResizeObserver(scheduleFit);
+    map.on('popupopen', ({popup}) => {
+        if (!desktopPopupPan.has(popup)) return;
+        currentPopup = popup;
+        const container = popup.getElement();
+        popupSize.observe(container);
+        if (!keyboardPopups.has(container)) {
+            container.addEventListener('keydown', event => {
+                const close = event.key === 'Escape' ||
+                    (event.key === ' ' && event.target.matches('.leaflet-popup-close-button'));
+                if (compactViewport.matches && close) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                    map.closePopup();
+                    mapContainer.focus({preventScroll: true});
+                }
+            });
+            keyboardPopups.add(container);
+        }
+        panOnOpen = true;
+        scheduleFit();
+    });
+    map.on('popupclose', ({popup}) => {
+        if (currentPopup !== popup) return;
+        popupSize.unobserve(popup.getElement());
+        currentPopup = null;
+        panOnOpen = false;
+    });
+    map.on('zoomstart', () => { zooming = true; });
+    map.on('zoomend', () => {
+        zooming = false;
+        scheduleFit();
+    });
+    map.on('move resize', scheduleFit);
+    compactViewport.addEventListener('change', scheduleFit);
+    return scheduleFit;
+}
+
+function installCompactTitle() {
+    const title = document.querySelector('.battle-title');
+    const subtitle = title.querySelector('.map-subtitle');
+    const actions = title.querySelector('.title-actions');
+    const links = [...actions.querySelectorAll('a')];
+    const intro = document.querySelector('.compact-about-intro');
+    const navigation = intro.querySelector('nav');
+
+    function placeAboutContent() {
+        const focused = document.activeElement;
+        if (compactViewport.matches) {
+            intro.prepend(subtitle);
+            navigation.append(...links);
+        } else {
+            title.insertBefore(subtitle, actions);
+            actions.append(...links);
+        }
+        if (links.includes(focused)) {
+            const focusTarget = aboutDialog.open ? aboutDialog.querySelector('button') : aboutButton;
+            focusTarget.focus();
+        }
+    }
+
+    compactViewport.addEventListener('change', placeAboutContent);
+    placeAboutContent();
+}
+
+function installCompactControls(map, layerControl, historicalOverlay) {
+    const controls = document.querySelector('.compact-controls');
+    const layersButton = document.getElementById('compact-layers-button');
+    const filtersButton = document.getElementById('compact-filters-button');
+    const layers = document.getElementById('compact-layers');
+    const filters = document.getElementById('compact-filters');
+    const layerSelector = layerControl.getContainer();
+    const overlayList = layerSelector.querySelector('.leaflet-control-layers-overlays');
+    const symbols = new Map([...document.querySelectorAll('#map-legend li')]
+        .map(item => [item.textContent.trim(), item.querySelector('.battle-dot')]));
+    const placements = [
+        [layerSelector, layers],
+        [document.querySelector('.battle-legend'), layers],
+        [document.getElementById('historical-control'), filters]
+    ].map(([node, panel]) => ({node, panel, parent: node.parentNode, next: node.nextSibling}));
+    const panels = new Map([[layersButton, layers], [filtersButton, filters]]);
+    let openButton = null;
+
+    function addLayerSymbols() {
+        for (const checkbox of overlayList.querySelectorAll('input[type="checkbox"]')) {
+            const label = checkbox.nextElementSibling;
+            if (label.classList.contains('battle-dot')) continue;
+            const symbol = symbols.get(label.textContent.trim());
+            if (symbol) checkbox.after(symbol.cloneNode(true));
+        }
+    }
+
+    // Leaflet recreates its rows when layers change outside the selector.
+    const layerRows = new MutationObserver(addLayerSymbols);
+
+    function closePanel(restoreFocus = false) {
+        if (!openButton) return;
+        const button = openButton;
+        openButton = null;
+        panels.get(button).hidden = true;
+        button.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) button.focus();
+    }
+
+    for (const [button, panel] of panels) {
+        button.addEventListener('click', () => {
+            const wasOpen = openButton === button;
+            closePanel();
+            if (wasOpen) return;
+            map.closePopup();
+            openButton = button;
+            panel.hidden = false;
+            button.setAttribute('aria-expanded', 'true');
+        });
+    }
+
+    function updateFilterAvailability() {
+        const available = map.hasLayer(historicalOverlay);
+        if (!available && openButton === filtersButton) {
+            const focusWasInside = filters.contains(document.activeElement);
+            closePanel();
+            if (focusWasInside) layersButton.focus();
+        }
+        if (!available && document.activeElement === filtersButton) layersButton.focus();
+        filtersButton.hidden = !available;
+    }
+
+    function placeControls() {
+        const compact = compactViewport.matches;
+        const focused = document.activeElement;
+        const placement = placements.find(({node}) => node.contains(focused));
+        const focusedTrigger = panels.has(focused);
+        closePanel();
+        for (const {node, panel, parent, next} of placements) {
+            if (compact) panel.append(node);
+            else parent.insertBefore(node, next);
+        }
+        if (compact) {
+            addLayerSymbols();
+            layerRows.observe(overlayList, {childList: true});
+        } else {
+            layerRows.disconnect();
+            for (const symbol of overlayList.querySelectorAll('.battle-dot')) symbol.remove();
+        }
+        controls.hidden = !compact;
+        if (placement || focusedTrigger) {
+            const trigger = placement?.panel === filters && !filtersButton.hidden ? filtersButton : layersButton;
+            const target = compact ? trigger : placement ? focused : aboutButton;
+            target.focus();
+        }
+    }
+
+    document.addEventListener('click', event => {
+        if (openButton && !controls.contains(event.target)) closePanel();
+    }, {capture: true});
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && openButton) {
+            event.preventDefault();
+            event.stopPropagation();
+            closePanel(true);
+        }
+    }, {capture: true});
+    map.on('popupopen', () => closePanel());
+    map.on('overlayadd overlayremove', updateFilterAvailability);
+    compactViewport.addEventListener('change', placeControls);
+
+    const mapContainer = map.getContainer();
+    const fitOpenPopup = installCompactPopups(map);
+    const measured = new Map([
+        [document.querySelector('.battle-title'), '--compact-title-height'],
+        [mapContainer.querySelector('.leaflet-control-attribution'), '--map-attribution-height']
+    ]);
+    const updateHeight = node => document.documentElement.style.setProperty(
+        measured.get(node), node.getBoundingClientRect().height + 'px');
+    const observer = new ResizeObserver(entries => {
+        for (const {target} of entries) {
+            if (target === mapContainer) {
+                const size = map.getSize();
+                if (size.x !== target.clientWidth || size.y !== target.clientHeight) {
+                    map.invalidateSize({debounceMoveend: true});
+                }
+            } else {
+                updateHeight(target);
+            }
+        }
+        fitOpenPopup();
+    });
+    observer.observe(mapContainer);
+    for (const node of measured.keys()) {
+        updateHeight(node);
+        observer.observe(node);
+    }
+
+    updateFilterAvailability();
+    placeControls();
+}
+
+installCompactTitle();
 
 const mapReady = initializeMap();
 mapReady.catch(error => {
