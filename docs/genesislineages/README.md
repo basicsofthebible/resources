@@ -6,42 +6,46 @@ Genesis Lineages compares the recorded lifespans and named-son relationships of 
 
 [![Combined light-mode figure with the lifespan timeline, lollipop chart and scatterplot](graphics/genesis-lineages-combined-light.svg)](graphics/genesis-lineages-combined-light.svg)
 
-## Data sources and normalization
+## Data sources
 
-The authoritative source for this edition is the March 2025 workbook **Adam-Abraham Updated 3-2025.xlsx**, part of the [Timeline of Biblical Events](https://basicsofthebible.org/tbe/) update. Its genealogy draws on chronologies described in *Halley’s Bible Handbook* and *The Ryrie Study Bible*. Earlier workbook editions, the published timeline and the legacy Tableau visualization were used for historical comparison.  
+The genealogy data is based on the original [*Interactive Timeline of Bible History*](https://basicsofthebible.org/projects/interactivetimeline/) from 2007, incorporating revisions made for the 2017 Tableau visualization and the 2025 update of the [*Timeline of Biblical Events*](https://basicsofthebible.org/tbe/).
 
-The normalization records stable person identifiers, generation order, named-lineage relationships, workbook chronology and Scripture. It distinguishes saved elapsed births and spans from calculated markers and retains source discrepancies. The working genealogy covers Adam through Joseph. The validated browser projection covers Adam through Abraham and retains Abraham’s reference to Isaac as the named son. Read the [JSON served by the authoritative application](https://basicsofthebible.org/genesislineages/data/genesis_lineages.json) to inspect the exact records. Its release SHA-256 is `cbe392091b6d6de9060b1872b23d145a790d82e720abb38bff7f9a641d396f82`. The workbook and working data remain source material.
+The dataset contains patriarch names, generation order, lineage relationships, lifespans, chronology, and Scripture. The working dataset covers Adam through Joseph. The interactive visualization covers Adam through Abraham and includes Isaac as Abraham’s named son.
 
-| Field or decision | How it is used |
+## Chronology
+
+The genealogies in Genesis 5 and Genesis 11:10–32 provide the basis for calculating patriarch lifespans and intervals between generations. The accounts of Abraham, Isaac, Jacob, and Joseph provide additional chronological information. The chronology uses the values Scripture directly records for a given event and distinguishes them from calculations, historical assumptions, and traditional estimates.
+
+Absolute dates in the underlying data are back-calculated using the assumptions described in the original timeline appendix, with minor revisions in 2017 and 2025. The chronology uses the early date of 1446 BC for the Exodus, derived from 1 Kings 6:1 and a proposed date of 966 BC for the fourth year of Solomon’s reign. Under the assumptions of the original chronology, Exodus 12:40 places Jacob’s entry into Egypt 430 years earlier.
+
+The resulting BC dates are approximate. The interactive visualization displays relative years after Adam. For background, see the [*Interactive Timeline of Bible History in Perspective of World History*](https://basicsofthebible.org/projects/interactivetimeline/) and its [chronology appendix](https://basicsofthebible.org/assets/pdfs/InteractiveTimelineOfBibleHistory.pdf#page=9).
+
+## Data downloads
+
+| Format | Description |
 | --- | --- |
-| Elapsed births and endpoints | The lifespan bars display the saved workbook elapsed series in years after Adam. The alternative workbook BC chronologies remain in the JSON as source evidence. The charts use the elapsed series. |
-| Modeled birth marker | The workbook adds the named-son age to the parent’s elapsed birth. Peleg’s marker is **1787** after Adam and Reu’s separately recorded birth is **1789**. The chart preserves both workbook inputs. |
-| Modeled named-son ages | Noah’s age at Shem’s modeled birth is **502**, and Terah’s age at Abraham’s modeled birth is **130**. The selected passages contain ages **500** and **70** in verses that name three sons. The visualized ages follow the modeled relationships. |
-| Enoch’s endpoint | An open marker and the label “Taken” reflect the recorded distinction. Other lifespan endpoints use the ordinary bar ending. |
-| Calendar-date comparisons | Earlier printed endpoints for Noah span 948 years when combined across panels, versus the internally consistent 950-year workbook spans. The printed Flood range and the chronology implied from selected ages are also recorded separately. This edition uses the workbook elapsed chronology for plotting. |
+| [JSON](https://basicsofthebible.org/genesislineages/data/genesis_lineages.json) | Structured genealogy data, chronology, and Scripture |
+| [CSV](genesis_lineages.csv) | Tabular genealogy data for spreadsheets and other visualization tools |
 
-## Charts and interaction
+The CSV preserves the two alternative absolute chronologies as signed years, with negative numbers indicating BC. The endpoint column identifies Enoch’s endpoint as “taken.”
 
-The standalone site uses HTML, CSS and JavaScript. It reads a relative JSON asset and draws native SVG marks and labels. The timeline shares a years-after-Adam axis. The lollipop chart shows lifespan by generation. The bubble chart plots lifespan against years lived after the named son’s birth. Circle area represents the patriarch’s modeled age at that birth.
+## Visualization and interaction
 
-The mobile-first layout stacks the summary charts at smaller widths and redraws chart geometry when the container changes width. Pointer, keyboard and touch interactions link selection across all three charts and the exact-values table. The selected patriarch’s Scripture passage appears in a persistent details panel. Hover tooltips and the About dialog are temporary and preserve that selection. Light is the initial theme and the browser remembers an explicit choice.
+| Visualization | Description |
+| --- | --- |
+| Patriarch lifespans | Shows lifespans, overlapping generations, and the births of named sons. |
+| Lifespan by generation | Compares the lifespans of successive patriarchs. |
+| Bubble chart | Compares total lifespan with the years lived after the named son’s birth. Bubble size represents the patriarch’s age at that birth. |
 
-| Lineage | Light | Dark |
-| --- | --- | --- |
-| Adam–Noah | `#336699` | `#6795C2` |
-| Shem–Abraham | `#990000` | `#FFCC00` |
+Selecting a patriarch in any chart or in the data table highlights the corresponding entries and reveals the associated genealogy information and Scripture passage. The visualization supports desktop and mobile devices, with light and dark viewing modes.
+
+[Explore Genesis Lineages](https://basicsofthebible.org/genesislineages/)
 
 - [Lifespan by generation, dark SVG](graphics/genesis-lineages-lifespan-by-generation-dark.svg)
 - [Years lived after the named son’s birth, light SVG](graphics/genesis-lineages-years-lived-after-named-sons-birth-light.svg)
 
-## Scripture and attribution
+## Sources and attribution
 
-The details panel preserves the workbook’s chapter labels and quotations verbatim. The historic Tableau export credits the [World English Bible (WEB)](https://worldenglish.bible/), which is public domain. The workbook cells do not identify a translation edition. Comparison with current WEB Classic found 17 matching selections after whitespace and verse-label normalization, with minor wording or punctuation variants in three selections. The transcriptions preserve those variants.
+The genealogy draws on chronologies described in *Halley’s Bible Handbook* and *The Ryrie Study Bible*. The 2017 Tableau visualization credits the [World English Bible (WEB)](https://worldenglish.bible/), which is public domain.
 
-Original design and content by Shawn Handran, [Basics of the Bible](https://basicsofthebible.org/). Original content is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). World English Bible quotations are public domain.
-
-## Reproducing and validating the publication graphics
-
-The export workflow starts with the validated browser JSON and the same chart renderers as the hosted visualization. It uses a fixed desktop viewport of 1440 × 1000 in local Microsoft Edge, with Arial measured before label placement. The export captures the unselected SVGs, converts computed chart styles into presentation attributes, carries the live labels and appropriate legend keys into standalone artboards, and drops the interaction layers. It produces light and dark individual and combined figures. The 16:9 Jekyll feature reuses the light timeline’s mark coordinates and adjusts only composition and typography. The [graphics manifest](graphics/manifest.json) records dimensions and checksums for the three figures provided here.
-
-The G2 checks verified the source projection. Browser regressions covered chart geometry, both palettes, exact values and all 20 displayed Scripture passages, keyboard interaction, and touch-emulated layouts. The standalone SVGs were opened independently in Edge, imported into PowerPoint as pictures, and checked for editable text in Illustrator. A matching browser and font help reproduce the same label placement. Emulator and import results describe the tested environments. They are not an accessibility conformance statement or a guarantee for every Office version.
+Original design and content by Shawn Handran, [basicsofthebible.org](https://basicsofthebible.org/), licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
