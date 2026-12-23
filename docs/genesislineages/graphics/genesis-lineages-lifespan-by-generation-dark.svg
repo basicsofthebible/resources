@@ -1,0 +1,146 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="647" viewBox="0 0 630 647" role="img" aria-labelledby="graphic-title" aria-describedby="graphic-description">
+  <title id="graphic-title">Lifespan by generation</title>
+  <desc id="graphic-description">The patriarchs’ lifespans in years, plotted in lineage order.</desc>
+  <rect width="630" height="647" fill="#2A2D2F" />
+  <g id="trend-chart" transform="translate(30 30)">
+    <rect width="570" height="549" rx="9" fill="#34383B" stroke="#363A3D" />
+    <text x="22" y="35" fill="#CCCCCC" font-family="Arial" font-size="22" font-weight="700">Lifespan by generation</text>
+    <g data-legend="lineage">
+      <rect x="292" y="569" width="15" height="8" rx="2" fill="#6795C2" />
+      <text x="315" y="578" fill="#CCCCCC" font-family="Arial" font-size="14" font-weight="400">Adam–Noah</text>
+      <rect x="420" y="569" width="15" height="8" rx="2" fill="#FFCC00" />
+      <text x="443" y="578" fill="#CCCCCC" font-family="Arial" font-size="14" font-weight="400">Shem–Abraham</text>
+    </g>
+    <g data-plot="trend" transform="translate(22 58)">
+      <text x="108" y="13" fill="#CCCCCC" stroke="none" data-mark="axis-label" font-family="Arial" font-size="12" font-weight="700" text-anchor="start">Lifespan (years)</text>
+      <g>
+        <rect x="0" y="45" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+        <rect x="0" y="87" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+        <rect x="0" y="129" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+        <rect x="0" y="171" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+        <rect x="0" y="213" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+        <rect x="0" y="255" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+        <rect x="0" y="297" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+        <rect x="0" y="339" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+        <rect x="0" y="381" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+        <rect x="0" y="423" width="526" height="21" fill="#3A3E41" stroke="none" data-mark="row-band" />
+      </g>
+      <g>
+        <line x1="108" x2="108" y1="45" y2="465" fill="#000000" stroke="#85898C" stroke-width="1" data-mark="axis-line" />
+        <text x="108" y="36" fill="#B6B6B6" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">0</text>
+        <line x1="207" x2="207" y1="45" y2="465" fill="#000000" stroke="#55585A" stroke-width="1" data-mark="grid-line" />
+        <text x="207" y="36" fill="#B6B6B6" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">250</text>
+        <line x1="306" x2="306" y1="45" y2="465" fill="#000000" stroke="#55585A" stroke-width="1" data-mark="grid-line" />
+        <text x="306" y="36" fill="#B6B6B6" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">500</text>
+        <line x1="405" x2="405" y1="45" y2="465" fill="#000000" stroke="#55585A" stroke-width="1" data-mark="grid-line" />
+        <text x="405" y="36" fill="#B6B6B6" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">750</text>
+        <line x1="504" x2="504" y1="45" y2="465" fill="#000000" stroke="#55585A" stroke-width="1" data-mark="grid-line" />
+        <text x="504" y="36" fill="#B6B6B6" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">1,000</text>
+      </g>
+      <g>
+        <g data-person-id="genesis:adam" data-lineage-group="adam-noah" aria-label="Adam, Lifespan 930 years">
+          <text x="4" y="59.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Adam</text>
+          <line x1="108" x2="476.28" y1="55.5" y2="55.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="476.28" cy="55.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:seth" data-lineage-group="adam-noah" aria-label="Seth, Lifespan 912 years">
+          <text x="4" y="80.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Seth</text>
+          <line x1="108" x2="469.152" y1="76.5" y2="76.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="469.152" cy="76.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:enosh" data-lineage-group="adam-noah" aria-label="Enosh, Lifespan 905 years">
+          <text x="4" y="101.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Enosh</text>
+          <line x1="108" x2="466.38" y1="97.5" y2="97.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="466.38" cy="97.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:kenan" data-lineage-group="adam-noah" aria-label="Kenan, Lifespan 910 years">
+          <text x="4" y="122.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Kenan</text>
+          <line x1="108" x2="468.36" y1="118.5" y2="118.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="468.36" cy="118.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:mahalalel" data-lineage-group="adam-noah" aria-label="Mahalalel, Lifespan 895 years">
+          <text x="4" y="143.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Mahalalel</text>
+          <line x1="108" x2="462.42" y1="139.5" y2="139.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="462.42" cy="139.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:jared" data-lineage-group="adam-noah" aria-label="Jared, Lifespan 962 years">
+          <text x="4" y="164.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Jared</text>
+          <line x1="108" x2="488.952" y1="160.5" y2="160.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="488.952" cy="160.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:enoch" data-lineage-group="adam-noah" aria-label="Enoch, Lifespan 365 years">
+          <text x="4" y="185.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Enoch</text>
+          <line x1="108" x2="252.54" y1="181.5" y2="181.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="252.54" cy="181.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:methuselah" data-lineage-group="adam-noah" aria-label="Methuselah, Lifespan 969 years">
+          <text x="4" y="206.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Methuselah</text>
+          <line x1="108" x2="491.724" y1="202.5" y2="202.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="491.724" cy="202.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:lamech" data-lineage-group="adam-noah" aria-label="Lamech, Lifespan 777 years">
+          <text x="4" y="227.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Lamech</text>
+          <line x1="108" x2="415.692" y1="223.5" y2="223.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="415.692" cy="223.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:noah" data-lineage-group="adam-noah" aria-label="Noah, Lifespan 950 years">
+          <text x="4" y="248.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Noah</text>
+          <line x1="108" x2="484.2" y1="244.5" y2="244.5" fill="#000000" stroke="#6795C2" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="484.2" cy="244.5" r="3.8" fill="#6795C2" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:shem" data-lineage-group="shem-abraham" aria-label="Shem, Lifespan 600 years">
+          <text x="4" y="269.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Shem</text>
+          <line x1="108" x2="345.6" y1="265.5" y2="265.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="345.6" cy="265.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:arphaxad" data-lineage-group="shem-abraham" aria-label="Arphaxad, Lifespan 438 years">
+          <text x="4" y="290.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Arphaxad</text>
+          <line x1="108" x2="281.448" y1="286.5" y2="286.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="281.448" cy="286.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:shelah" data-lineage-group="shem-abraham" aria-label="Shelah, Lifespan 433 years">
+          <text x="4" y="311.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Shelah</text>
+          <line x1="108" x2="279.46799999999996" y1="307.5" y2="307.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="279.46799999999996" cy="307.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:eber" data-lineage-group="shem-abraham" aria-label="Eber, Lifespan 464 years">
+          <text x="4" y="332.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Eber</text>
+          <line x1="108" x2="291.744" y1="328.5" y2="328.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="291.744" cy="328.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:peleg" data-lineage-group="shem-abraham" aria-label="Peleg, Lifespan 239 years">
+          <text x="4" y="353.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Peleg</text>
+          <line x1="108" x2="202.644" y1="349.5" y2="349.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="202.644" cy="349.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:reu" data-lineage-group="shem-abraham" aria-label="Reu, Lifespan 239 years">
+          <text x="4" y="374.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Reu</text>
+          <line x1="108" x2="202.644" y1="370.5" y2="370.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="202.644" cy="370.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:serug" data-lineage-group="shem-abraham" aria-label="Serug, Lifespan 230 years">
+          <text x="4" y="395.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Serug</text>
+          <line x1="108" x2="199.07999999999998" y1="391.5" y2="391.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="199.07999999999998" cy="391.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:nahor" data-lineage-group="shem-abraham" aria-label="Nahor, Lifespan 148 years">
+          <text x="4" y="416.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Nahor</text>
+          <line x1="108" x2="166.608" y1="412.5" y2="412.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="166.608" cy="412.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:terah" data-lineage-group="shem-abraham" aria-label="Terah, Lifespan 205 years">
+          <text x="4" y="437.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Terah</text>
+          <line x1="108" x2="189.18" y1="433.5" y2="433.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="189.18" cy="433.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+        <g data-person-id="genesis:abraham" data-lineage-group="shem-abraham" aria-label="Abraham, Lifespan 175 years">
+          <text x="4" y="458.9" fill="#CCCCCC" stroke="none" data-mark="person-label" font-family="Arial" font-size="14" font-weight="400" text-anchor="start">Abraham</text>
+          <line x1="108" x2="177.3" y1="454.5" y2="454.5" fill="#000000" stroke="#FFCC00" stroke-width="1.5" data-mark="trend-stem" />
+          <circle cx="177.3" cy="454.5" r="3.8" fill="#FFCC00" stroke="none" data-mark="trend-dot" />
+        </g>
+      </g>
+    </g>
+  </g>
+  <text x="30" y="629" fill="#B6B6B6" font-family="Arial" font-size="13" font-weight="400">Shawn Handran. Original content licensed under CC BY-NC-SA 4.0.</text>
+</svg>

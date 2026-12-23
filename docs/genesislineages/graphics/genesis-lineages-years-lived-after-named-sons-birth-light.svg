@@ -1,0 +1,86 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="672" viewBox="0 0 630 672" role="img" aria-labelledby="graphic-title" aria-describedby="graphic-description">
+  <title id="graphic-title">Years lived after the named son’s birth</title>
+  <desc id="graphic-description">Lifespan versus years lived after the named son’s birth. Circle area represents the patriarch’s modeled age at that birth.</desc>
+  <rect width="630" height="672" fill="#FFFFFF" />
+  <g id="scatter-chart" transform="translate(30 30)">
+    <rect width="570" height="574" rx="9" fill="#F8F9FA" stroke="#EBEBEB" />
+    <text x="22" y="35" fill="#333333" font-family="Arial" font-size="22" font-weight="700">Years lived after the named son’s birth</text>
+    <g data-legend="lineage">
+      <rect x="292" y="594" width="15" height="8" rx="2" fill="#336699" />
+      <text x="315" y="603" fill="#333333" font-family="Arial" font-size="14" font-weight="400">Adam–Noah</text>
+      <rect x="420" y="594" width="15" height="8" rx="2" fill="#990000" />
+      <text x="443" y="603" fill="#333333" font-family="Arial" font-size="14" font-weight="400">Shem–Abraham</text>
+    </g>
+    <g data-legend="bubble-size">
+      <text x="22" y="60" fill="#333333" font-family="Arial" font-size="14" font-weight="400">Age at named son’s birth (years)</text>
+      <circle cx="252" cy="55" r="2.683840531775314" fill="none" stroke="#666666" stroke-width="1.5" data-age="30" />
+      <text x="266" y="60" fill="#333333" font-family="Arial" font-size="14" font-weight="400">30</text>
+      <circle cx="314" cy="55" r="5.586859582985776" fill="none" stroke="#666666" stroke-width="1.5" data-age="130" />
+      <text x="328" y="60" fill="#333333" font-family="Arial" font-size="14" font-weight="400">130</text>
+      <circle cx="376" cy="55" r="10.956733089748969" fill="none" stroke="#666666" stroke-width="1.5" data-age="500" />
+      <text x="390" y="60" fill="#333333" font-family="Arial" font-size="14" font-weight="400">500</text>
+    </g>
+    <g data-plot="scatter" transform="translate(22 83)">
+      <g>
+        <line x1="42" x2="504" y1="419" y2="419" fill="#000000" stroke="#777777" stroke-width="1" data-mark="axis-line" />
+        <text x="36" y="423" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="end">0</text>
+        <line x1="42" x2="504" y1="323" y2="323" fill="#000000" stroke="#CBCBCB" stroke-width="1" data-mark="grid-line" />
+        <text x="36" y="327" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="end">250</text>
+        <line x1="42" x2="504" y1="227" y2="227" fill="#000000" stroke="#CBCBCB" stroke-width="1" data-mark="grid-line" />
+        <text x="36" y="231" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="end">500</text>
+        <line x1="42" x2="504" y1="131" y2="131" fill="#000000" stroke="#CBCBCB" stroke-width="1" data-mark="grid-line" />
+        <text x="36" y="135" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="end">750</text>
+        <line x1="42" x2="504" y1="35" y2="35" fill="#000000" stroke="#CBCBCB" stroke-width="1" data-mark="grid-line" />
+        <text x="36" y="39" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="end">1,000</text>
+        <line x1="42" x2="42" y1="35" y2="419" fill="#000000" stroke="#777777" stroke-width="1" data-mark="axis-line" />
+        <text x="42" y="436" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">0</text>
+        <line x1="144.66666666666669" x2="144.66666666666669" y1="35" y2="419" fill="#000000" stroke="#CBCBCB" stroke-width="1" data-mark="grid-line" />
+        <text x="144.66666666666669" y="436" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">200</text>
+        <line x1="247.33333333333334" x2="247.33333333333334" y1="35" y2="419" fill="#000000" stroke="#CBCBCB" stroke-width="1" data-mark="grid-line" />
+        <text x="247.33333333333334" y="436" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">400</text>
+        <line x1="350" x2="350" y1="35" y2="419" fill="#000000" stroke="#CBCBCB" stroke-width="1" data-mark="grid-line" />
+        <text x="350" y="436" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">600</text>
+        <line x1="452.6666666666667" x2="452.6666666666667" y1="35" y2="419" fill="#000000" stroke="#CBCBCB" stroke-width="1" data-mark="grid-line" />
+        <text x="452.6666666666667" y="436" fill="#666666" stroke="none" data-mark="tick-label" font-family="Arial" font-size="12" font-weight="400" text-anchor="middle">800</text>
+      </g>
+      <text x="42" y="14" fill="#333333" stroke="none" data-mark="axis-label" font-family="Arial" font-size="12" font-weight="700" text-anchor="start">Lifespan (years)</text>
+      <text x="273" y="461" fill="#333333" stroke="none" data-mark="axis-label" font-family="Arial" font-size="12" font-weight="700" text-anchor="middle">Years after named son’s birth</text>
+      <g>
+        <circle cx="271.97333333333336" cy="54.19999999999999" r="10.978624686179959" data-person-id="genesis:noah" data-lineage-group="adam-noah" aria-label="Noah, Age at son’s birth 502 years, Years lived afterward 448 years, Lifespan 950 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="443.4266666666667" cy="46.903999999999996" r="6.7006492222768985" data-person-id="genesis:methuselah" data-lineage-group="adam-noah" aria-label="Methuselah, Age at son’s birth 187 years, Years lived afterward 782 years, Lifespan 969 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="347.43333333333334" cy="120.632" r="6.6104614059837" data-person-id="genesis:lamech" data-lineage-group="adam-noah" aria-label="Lamech, Age at son’s birth 182 years, Years lived afterward 595 years, Lifespan 777 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="452.6666666666667" cy="49.591999999999985" r="6.236681810065349" data-person-id="genesis:jared" data-lineage-group="adam-noah" aria-label="Jared, Age at son’s birth 162 years, Years lived afterward 800 years, Lifespan 962 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="452.6666666666667" cy="61.879999999999995" r="5.586859582985776" data-person-id="genesis:adam" data-lineage-group="adam-noah" aria-label="Adam, Age at son’s birth 130 years, Years lived afterward 800 years, Lifespan 930 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="80.5" cy="340.28" r="5.586859582985776" data-person-id="genesis:terah" data-lineage-group="shem-abraham" aria-label="Terah, Age at son’s birth 130 years, Years lived afterward 75 years, Lifespan 205 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="456.26" cy="68.79199999999997" r="5.021005875320203" data-person-id="genesis:seth" data-lineage-group="adam-noah" aria-label="Seth, Age at son’s birth 105 years, Years lived afterward 807 years, Lifespan 912 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="298.6666666666667" cy="188.6" r="4.9" data-person-id="genesis:shem" data-lineage-group="shem-abraham" aria-label="Shem, Age at son’s birth 100 years, Years lived afterward 500 years, Lifespan 600 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="80.5" cy="351.8" r="4.9" data-person-id="genesis:abraham" data-lineage-group="shem-abraham" aria-label="Abraham, Age at son’s birth 100 years, Years lived afterward 75 years, Lifespan 175 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="460.3666666666667" cy="71.48000000000002" r="4.648548160447517" data-person-id="genesis:enosh" data-lineage-group="adam-noah" aria-label="Enosh, Age at son’s birth 90 years, Years lived afterward 815 years, Lifespan 905 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="473.2" cy="69.56" r="4.0996341300169705" data-person-id="genesis:kenan" data-lineage-group="adam-noah" aria-label="Kenan, Age at son’s birth 70 years, Years lived afterward 840 years, Lifespan 910 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="468.06666666666666" cy="75.32" r="3.950506296666289" data-person-id="genesis:mahalalel" data-lineage-group="adam-noah" aria-label="Mahalalel, Age at son’s birth 65 years, Years lived afterward 830 years, Lifespan 895 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="196" cy="278.84000000000003" r="3.950506296666289" data-person-id="genesis:enoch" data-lineage-group="adam-noah" aria-label="Enoch, Age at son’s birth 65 years, Years lived afterward 300 years, Lifespan 365 years" fill="none" stroke="#336699" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="248.87333333333333" cy="250.808" r="2.898879093718812" data-person-id="genesis:arphaxad" data-lineage-group="shem-abraham" aria-label="Arphaxad, Age at son’s birth 35 years, Years lived afterward 403 years, Lifespan 438 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="262.73333333333335" cy="240.824" r="2.8571664284741973" data-person-id="genesis:eber" data-lineage-group="shem-abraham" aria-label="Eber, Age at son’s birth 34 years, Years lived afterward 430 years, Lifespan 464 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="148.26" cy="327.224" r="2.7718585822512662" data-person-id="genesis:reu" data-lineage-group="shem-abraham" aria-label="Reu, Age at son’s birth 32 years, Years lived afterward 207 years, Lifespan 239 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="248.87333333333333" cy="252.728" r="2.683840531775314" data-person-id="genesis:shelah" data-lineage-group="shem-abraham" aria-label="Shelah, Age at son’s birth 30 years, Years lived afterward 403 years, Lifespan 433 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="149.28666666666666" cy="327.224" r="2.683840531775314" data-person-id="genesis:peleg" data-lineage-group="shem-abraham" aria-label="Peleg, Age at son’s birth 30 years, Years lived afterward 209 years, Lifespan 239 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="144.66666666666669" cy="330.68" r="2.683840531775314" data-person-id="genesis:serug" data-lineage-group="shem-abraham" aria-label="Serug, Age at son’s birth 30 years, Years lived afterward 200 years, Lifespan 230 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+        <circle cx="103.08666666666667" cy="362.168" r="2.638730755495907" data-person-id="genesis:nahor" data-lineage-group="shem-abraham" aria-label="Nahor, Age at son’s birth 29 years, Years lived afterward 119 years, Lifespan 148 years" fill="none" stroke="#990000" stroke-width="1.5" data-mark="scatter-point" />
+      </g>
+      <g>
+        <g>
+          <line x1="446.54401177505724" x2="432.07979679107666" y1="65.44886672750793" y2="73.88000106811523" fill="#000000" stroke="#666666" stroke-width="0.8" />
+          <text x="429.07979679107666" y="77.88000106811523" fill="#333333" stroke="none" font-family="Arial" font-size="12" font-weight="400" text-anchor="end">Adam</text>
+          <text x="205.95050621032715" y="282.8399963378906" fill="#333333" stroke="none" font-family="Arial" font-size="12" font-weight="400" text-anchor="start">Enoch</text>
+          <text x="254.99470329284668" y="58.20000076293945" fill="#333333" stroke="none" font-family="Arial" font-size="12" font-weight="400" text-anchor="end">Noah</text>
+          <text x="360.04378032684326" y="124.63200378417969" fill="#333333" stroke="none" font-family="Arial" font-size="12" font-weight="400" text-anchor="start">Lamech</text>
+          <text x="309.56665658950806" y="192.60000610351562" fill="#333333" stroke="none" font-family="Arial" font-size="12" font-weight="400" text-anchor="start">Shem</text>
+          <line x1="82.42840901765534" x2="88.40000009536743" y1="357.90254790175334" y2="376.79998779296875" fill="#000000" stroke="#666666" stroke-width="0.8" />
+          <text x="91.40000009536743" y="380.79998779296875" fill="#333333" stroke="none" font-family="Arial" font-size="12" font-weight="400" text-anchor="start">Abraham</text>
+        </g>
+      </g>
+    </g>
+  </g>
+  <text x="30" y="654" fill="#666666" font-family="Arial" font-size="13" font-weight="400">Shawn Handran. Original content licensed under CC BY-NC-SA 4.0.</text>
+</svg>

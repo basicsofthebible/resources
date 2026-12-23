@@ -23,6 +23,13 @@ An interactive map of military events recorded in the Bible, alongside selected 
 - [Launch Biblical Military Events](https://basicsofthebible.github.io/resources/biblicalmilitaryevents/)
 - [Project documentation](docs/biblicalmilitaryevents/README.md)
 
+### Genesis Lineages
+
+An interactive visualization of the genealogy from Adam to Abraham, with linked charts of patriarch lifespans and generations.
+
+- [Launch Genesis Lineages](https://basicsofthebible.org/genesislineages/)
+- [Project documentation](docs/genesislineages/)
+
 ## Workflows
 
 **[workflows/](workflows/README.md)** — Reusable Python notebooks, supporting code, datasets, and examples documenting how selected resources were produced.

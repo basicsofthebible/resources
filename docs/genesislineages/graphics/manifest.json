@@ -1,0 +1,29 @@
+{
+  "g2_sha256": "cbe392091b6d6de9060b1872b23d145a790d82e720abb38bff7f9a641d396f82",
+  "graphics": [
+    {
+      "title": "Genesis Lineages",
+      "theme": "light",
+      "filename": "genesis-lineages-combined-light.svg",
+      "width": 1222,
+      "height": 1354,
+      "sha256": "848c00a15836ab39f540c4fd16c0d8c030cbcebfe82f42185c6b67fefe9d99ac"
+    },
+    {
+      "title": "Lifespan by generation",
+      "theme": "dark",
+      "filename": "genesis-lineages-lifespan-by-generation-dark.svg",
+      "width": 630,
+      "height": 647,
+      "sha256": "aa42724b2456f028f61e7a0f0cea8bb0f4f816ce27814de42659c198b381bc63"
+    },
+    {
+      "title": "Years lived after the named son’s birth",
+      "theme": "light",
+      "filename": "genesis-lineages-years-lived-after-named-sons-birth-light.svg",
+      "width": 630,
+      "height": 672,
+      "sha256": "68d04d30915d79023d04838b9d359758bfde5e1ce8f98747c242865bef207c14"
+    }
+  ]
+}
