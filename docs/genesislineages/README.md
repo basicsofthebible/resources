@@ -8,7 +8,7 @@ Genesis Lineages compares the recorded lifespans and named-son relationships of 
 
 ## Data sources and normalization
 
-The authoritative source for this edition is the March 2025 workbook **Adam-Abraham Updated 3-2025.xlsx**, part of the [Timeline of Biblical Events](https://basicsofthebible.org/tbe/) update. Its genealogy draws on chronologies described in *Halley’s Bible Handbook* and *The Ryrie Study Bible*. Earlier workbook editions, the published timeline and the legacy Tableau visualization were used for historical comparison. The exact workbook connection for Tableau remains unconfirmed.
+The authoritative source for this edition is the March 2025 workbook **Adam-Abraham Updated 3-2025.xlsx**, part of the [Timeline of Biblical Events](https://basicsofthebible.org/tbe/) update. Its genealogy draws on chronologies described in *Halley’s Bible Handbook* and *The Ryrie Study Bible*. Earlier workbook editions, the published timeline and the legacy Tableau visualization were used for historical comparison.  
 
 The normalization records stable person identifiers, generation order, named-lineage relationships, workbook chronology and Scripture. It distinguishes saved elapsed births and spans from calculated markers and retains source discrepancies. The working genealogy covers Adam through Joseph. The validated browser projection covers Adam through Abraham and retains Abraham’s reference to Isaac as the named son. Read the [JSON served by the authoritative application](https://basicsofthebible.org/genesislineages/data/genesis_lineages.json) to inspect the exact records. Its release SHA-256 is `cbe392091b6d6de9060b1872b23d145a790d82e720abb38bff7f9a641d396f82`. The workbook and working data remain source material.
 
